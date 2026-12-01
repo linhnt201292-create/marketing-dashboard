@@ -22,6 +22,17 @@
     "items": "Ghế VP Airblade D - 01  (ABED10A88BNB10B10PC1)"
   },
   {
+    "so": "265353",
+    "date": "27/11/2026",
+    "region": "HN",
+    "emp_id": "HNIKDMINH.02",
+    "emp_name": "Nguyễn Đức Minh",
+    "customer": "CÔNG TY CỔ PHẦN ĐẦU TƯ PHÁT TRIỂN MINH GLOBAL",
+    "brands": "The Mia",
+    "total_val": 0.0,
+    "items": "Ghế VP M1108-02 (M10809A73M485CB1AC1)"
+  },
+  {
     "so": "265003",
     "date": "04/11/2026",
     "region": "HN",
@@ -30,7 +41,7 @@
     "customer": "CÔNG TY TNHH MS. NGÂN'S ENGLISH",
     "brands": "Edu & Public",
     "total_val": 78750000.0,
-    "items": "Phonebooth đôi - PB-DOI (KT:  2200x1200x2200mm) WPB phủ laminate LK 020A; Bàn phonebooth - TB-01 (KT: 800x500x750mm) MFC 619EV (+1 sp khác)"
+    "items": "Bàn phonebooth - TB-01 (KT: 800x500x750mm) MFC 619EV; Sofa phonebooth (SF-01) - (KT: 1030x600x850mm) (+1 sp khác)"
   },
   {
     "so": "265041",
@@ -88,6 +99,17 @@
     "items": "Ghế VP M1090 (M09004A00NAG00BL41C8)"
   },
   {
+    "so": "265272",
+    "date": "25/11/2026",
+    "region": "HN",
+    "emp_id": "HNIKDYEN.01",
+    "emp_name": "Vũ Hoàng Yến",
+    "customer": "NGUYỄN BÁ THÀNH",
+    "brands": "Edu & Public, Khác",
+    "total_val": 1590000.0,
+    "items": "Ghế VP M1090 (M09004A00M1985CB5CC8); Hỗ trợ chi phí giao hàng"
+  },
+  {
     "so": "265043",
     "date": "17/11/2026",
     "region": "HN",
@@ -96,7 +118,7 @@
     "customer": "CÔNG TY TNHH TƯ VẤN KIẾN TRÚC VÀ DỊCH VỤ XÂY DỰNG YÊN YÊN",
     "brands": "The City",
     "total_val": 38262000.0,
-    "items": "Ghế VP Willy 07 (WLY07A10M465CTB1CC2); GHẾ VP WESLEY (WSY09A70M1865CB3CC2) (+4 sp khác)"
+    "items": "Bàn cụm 2 chỗ Platform - BC01 (KT : 1400 x 1200 x 750mm) MFC 611EV; Bàn đơn Platform - BD01 (KT : W1700 x D700 x H750mm) MFC 611EV (+4 sp khác)"
   },
   {
     "so": "264959",
@@ -105,7 +127,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CHỊ THẢO",
-    "brands": "Khác, Edu & Public",
+    "brands": "Edu & Public, Khác",
     "total_val": 1315740.0,
     "items": "Ghế nâng hạ Moto II; Phí giao hàng lắp đặt"
   },
@@ -116,7 +138,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY TNHH TM DV THIẾT KẾ XÂY DỰNG SUMSTYLE",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 2616300.0,
     "items": "Ghế VP M1104-02 (M10409A30M1385CB1CC8); Phí giao hàng lắp đặt"
   },
@@ -127,7 +149,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY TNHH ĐẦU TƯ XÂY DỰNG URBICONS",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 2930460.0,
     "items": "Ghế VP M1101_D - 02 (M101D06A30M210BB3PC1); Phí giao hàng lắp đặt"
   },
@@ -184,7 +206,7 @@
     "customer": "ANH TÙNG LÂM",
     "brands": "The City, Khác",
     "total_val": 16569900.0,
-    "items": "Ghế VP Willy 09 (WLY05A10NAG00BC1C0); Ghế VP REX 01 ( REX10A89M1385CTB2AC2 ) (+1 sp khác)"
+    "items": "Ghế VP Willy 09 (WLY05A10NAG00BC1C0); Ghế VP Willy 09 (WLY05A10NAG00BC1C0) (+2 sp khác)"
   },
   {
     "so": "265048",
@@ -193,7 +215,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY TNHH ORTHOLITE VIỆT NAM",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 5610000.0,
     "items": "Ghế VP M1085 (M08510A121M4385CTB1CC8); Phí giao hàng lắp đặt"
   },
@@ -204,7 +226,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY CỔ PHẦN NỘI THẤT AKA",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 6395400.0,
     "items": "Ghế VP M1102_ D 02 (M102D10A146M210BB4PC1); Phí giao hàng lắp đặt"
   },
@@ -248,7 +270,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "ANH ĐẶNG KIM NHỰT",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 2652000.0,
     "items": "Ghế VP 1108-01 (M10810A73M485CB1AC1); Phí giao hàng lắp đặt"
   },
@@ -281,7 +303,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY TNHH ĐẤT HỢP",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 1422900.0,
     "items": "GHẾ VP M1102_ D (M102D06A146M285CB5CC8); Phí giao hàng lắp đặt"
   },
@@ -292,7 +314,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY CỔ PHẦN  KỸ THUẬT HOÀNG LONG GIANG",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 2519400.0,
     "items": "Ghế VP M1071 (M07109A63M285CB1AC1); Phí giao hàng lắp đặt"
   },
@@ -303,7 +325,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI  DỊCH VỤ GIA NGUYỄN NGUYỄN",
-    "brands": "Khác, Edu & Public",
+    "brands": "Edu & Public, Khác",
     "total_val": 7428750.0,
     "items": "Ghế Bar Labsit 01; Phí giao hàng lắp đặt"
   },
@@ -347,9 +369,9 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY CỔ PHẦN TẬP ĐOÀN ĐỨC TƯỜNG",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 4126410.0,
-    "items": "Phí giao hàng lắp đặt; Ghế VP M1090  (M09004A00NAG00BL42C0)-không bánh xe"
+    "items": "Ghế VP M1090  (M09004A00NAG00BL42C0)-không bánh xe; Phí giao hàng lắp đặt"
   },
   {
     "so": "265157",
@@ -391,7 +413,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY CỔ PHẦN TẬP ĐOÀN ĐỨC TƯỜNG",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 71169480.0,
     "items": "GHẾ VP M1102_ T (M102T06A147M285CTB1CC2); Ghế VP M1111-01 (M111X10A90M1385CTB1CC2)- khung xám (+3 sp khác)"
   },
@@ -457,7 +479,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY TNHH  DỊCH VỤ  VỆ SINH CAO CẤP HAUS",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 4729332.0,
     "items": "Ghế VP M1106_D04 (M106D09A72M110BB3PC1); Phí giao hàng lắp đặt"
   },
@@ -479,7 +501,7 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY CỔ PHẦN VNG",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 18360000.0,
     "items": "GHẾ VP M1040 (M04005A74NAG00BC22C0); Phí giao hàng lắp đặt"
   },
@@ -490,9 +512,42 @@
     "emp_id": "HCMKDKHOA.02",
     "emp_name": "Lê Minh Khoa",
     "customer": "CÔNG TY TNHH  DỊCH VỤ  VỆ SINH CAO CẤP HAUS",
-    "brands": "Khác, The Mia",
+    "brands": "The Mia, Khác",
     "total_val": 9458664.0,
     "items": "Ghế VP M1106_D04 (M106D09A72M110BB3PC1); Phí giao hàng lắp đặt"
+  },
+  {
+    "so": "265288",
+    "date": "25/11/2026",
+    "region": "HCM",
+    "emp_id": "HCMKDKHOA.02",
+    "emp_name": "Lê Minh Khoa",
+    "customer": "Phan Thị Thảo Như",
+    "brands": "The Mia",
+    "total_val": 1183000.0,
+    "items": "Ghế VP M1101_D02 (M101D06A30M210BB3PC1)"
+  },
+  {
+    "so": "265341",
+    "date": "26/11/2026",
+    "region": "HCM",
+    "emp_id": "HCMKDKHOA.02",
+    "emp_name": "Lê Minh Khoa",
+    "customer": "CÔNG TY TNHH MTV SX TM ĐẠI PHÚC GT",
+    "brands": "The City",
+    "total_val": 3971000.0,
+    "items": "Ghế VP JAVA-D (JVAD06A131M285CB5CC2)"
+  },
+  {
+    "so": "265350",
+    "date": "28/11/2026",
+    "region": "HCM",
+    "emp_id": "HCMKDKHOA.02",
+    "emp_name": "Lê Minh Khoa",
+    "customer": "CÔNG TY TNHH THƯƠNG MẠI MXA",
+    "brands": "The City",
+    "total_val": 6300000.0,
+    "items": "Tay ghế A77- Iris (đen) - 388BB ARMREST; Lưng ghế IRIS D bọc lưới Mesh 31"
   },
   {
     "so": "265244",

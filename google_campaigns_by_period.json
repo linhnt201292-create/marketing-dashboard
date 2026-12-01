@@ -1,92 +1,125 @@
 {
   "all": [
     {
+      "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 13314584,
+      "clicks": 843,
+      "conversions": 41.5,
+      "cpa": 320833,
+      "ctr": 5.9
+    },
+    {
       "name": "The City-Ghế VP-Search-Miền Nam-10122025",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 12165839,
-      "clicks": 752,
-      "conversions": 12.9,
-      "cpa": 943088,
-      "ctr": 1.43
-    },
-    {
-      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 9835920,
-      "clicks": 182,
-      "conversions": 14.0,
-      "cpa": 702566,
-      "ctr": 19.33
+      "spend": 12601433,
+      "clicks": 1301,
+      "conversions": 13.21,
+      "cpa": 953931,
+      "ctr": 1.26
     },
     {
       "name": "The CiTy_Remarketing_90D_9/2026",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Hiển thị",
-      "spend": 9603450,
-      "clicks": 23950,
-      "conversions": 742.0,
-      "cpa": 12943,
-      "ctr": 15.34
+      "spend": 9508727,
+      "clicks": 25125,
+      "conversions": 846.87,
+      "cpa": 11228,
+      "ctr": 15.97
+    },
+    {
+      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 9310815,
+      "clicks": 166,
+      "conversions": 8.0,
+      "cpa": 1163852,
+      "ctr": 14.76
     },
     {
       "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 7952985,
-      "clicks": 218,
-      "conversions": 12.0,
-      "cpa": 662749,
-      "ctr": 8.21
+      "spend": 7802339,
+      "clicks": 315,
+      "conversions": 5.5,
+      "cpa": 1418607,
+      "ctr": 5.99
+    },
+    {
+      "name": "TheCity-hiển thị miền nam-26/08/26",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Performance Max",
+      "spend": 7600695,
+      "clicks": 37830,
+      "conversions": 572.45,
+      "cpa": 13277,
+      "ctr": 10.34
     },
     {
       "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Performance Max",
-      "spend": 5259114,
-      "clicks": 28120,
-      "conversions": 735.0,
-      "cpa": 7155,
-      "ctr": 12.59
+      "spend": 5742880,
+      "clicks": 35292,
+      "conversions": 902.36,
+      "cpa": 6364,
+      "ctr": 13.84
     },
     {
-      "name": "The City-Search-Brand City-Miền Nam-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
+      "name": "Search - Brand Mia - Miền Nam-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
       "type": "Tìm kiếm",
-      "spend": 2569345,
-      "clicks": 462,
-      "conversions": 14.5,
-      "cpa": 177196,
-      "ctr": 7.5
+      "spend": 5167986,
+      "clicks": 433,
+      "conversions": 15.5,
+      "cpa": 333418,
+      "ctr": 10.24
+    },
+    {
+      "name": "The Mia - Video YTB - 19.11",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tạo nhu cầu (Demand Gen)",
+      "spend": 4796153,
+      "clicks": 5674,
+      "conversions": 0.0,
+      "cpa": 0,
+      "ctr": 4.49
     },
     {
       "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 2467137,
-      "clicks": 1140,
-      "conversions": 81.0,
-      "cpa": 30458,
-      "ctr": 11.3
+      "spend": 3282795,
+      "clicks": 1823,
+      "conversions": 78.79,
+      "cpa": 41665,
+      "ctr": 10.53
     },
     {
-      "name": "The City - Search-Brand City-Miền Bắc-10122025",
+      "name": "The City-Search-Brand City-Miền Nam-10122025",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 890533,
-      "clicks": 211,
-      "conversions": 4.0,
-      "cpa": 222633,
-      "ctr": 9.48
+      "spend": 2391452,
+      "clicks": 649,
+      "conversions": 19.0,
+      "cpa": 125866,
+      "ctr": 8.38
     },
     {
       "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
@@ -95,64 +128,42 @@
       "type": "Tìm kiếm",
       "spend": 1322564,
       "clicks": 32,
-      "conversions": 44.0,
-      "cpa": 30058,
-      "ctr": 3.0
+      "conversions": 29.0,
+      "cpa": 45606,
+      "ctr": 2.96
     },
     {
       "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
       "brand": "The Mia",
       "account": "The Mia (958-066-7486)",
       "type": "Tìm kiếm",
-      "spend": 1050501,
-      "clicks": 26,
-      "conversions": 31.0,
-      "cpa": 33887,
-      "ctr": 2.86
+      "spend": 1069971,
+      "clicks": 29,
+      "conversions": 19.0,
+      "cpa": 56314,
+      "ctr": 3.05
     },
     {
-      "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
+      "name": "The City - Search-Brand City-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 9472607,
-      "clicks": 589,
-      "conversions": 91.5,
-      "cpa": 103526,
-      "ctr": 5.89
+      "spend": 505421,
+      "clicks": 222,
+      "conversions": 3.0,
+      "cpa": 168474,
+      "ctr": 8.75
     },
     {
       "name": "Search - Brand Mia - Miền Bắc-10122025",
       "brand": "The Mia",
       "account": "The Mia (958-066-7486)",
       "type": "Tìm kiếm",
-      "spend": 422054,
-      "clicks": 92,
-      "conversions": 8.0,
-      "cpa": 52757,
-      "ctr": 19.41
-    },
-    {
-      "name": "Search - Brand Mia - Miền Nam-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 4048855,
-      "clicks": 351,
-      "conversions": 10.5,
-      "cpa": 385605,
-      "ctr": 10.68
-    },
-    {
-      "name": "The Mia - Video YTB - 19.11",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tạo nhu cầu",
-      "spend": 2136944,
-      "clicks": 3102,
-      "conversions": 0.0,
-      "cpa": 0,
-      "ctr": 3.97
+      "spend": 480988,
+      "clicks": 124,
+      "conversions": 1.0,
+      "cpa": 480988,
+      "ctr": 21.53
     }
   ],
   "w1": [
@@ -161,88 +172,66 @@
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 5078362,
-      "clicks": 314,
-      "conversions": 5.7,
-      "cpa": 890941,
-      "ctr": 1.43
-    },
-    {
-      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 4105789,
-      "clicks": 76,
-      "conversions": 6.2,
-      "cpa": 662224,
-      "ctr": 19.33
+      "spend": 3597398,
+      "clicks": 294,
+      "conversions": 2.21,
+      "cpa": 1627782,
+      "ctr": 1.25
     },
     {
       "name": "The CiTy_Remarketing_90D_9/2026",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Hiển thị",
-      "spend": 4008749,
-      "clicks": 9997,
-      "conversions": 330.7,
-      "cpa": 12122,
-      "ctr": 15.34
+      "spend": 2628994,
+      "clicks": 8397,
+      "conversions": 242.36,
+      "cpa": 10847,
+      "ctr": 15.38
+    },
+    {
+      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 2310157,
+      "clicks": 33,
+      "conversions": 3.0,
+      "cpa": 770052,
+      "ctr": 21.29
     },
     {
       "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 3319799,
-      "clicks": 91,
-      "conversions": 5.3,
-      "cpa": 626377,
-      "ctr": 8.21
+      "spend": 1891585,
+      "clicks": 61,
+      "conversions": 0.5,
+      "cpa": 3783170,
+      "ctr": 6.87
     },
     {
       "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Performance Max",
-      "spend": 2195302,
-      "clicks": 11738,
-      "conversions": 327.6,
-      "cpa": 6701,
-      "ctr": 12.59
+      "spend": 1615073,
+      "clicks": 9707,
+      "conversions": 252.62,
+      "cpa": 6393,
+      "ctr": 13.49
     },
     {
-      "name": "The City-Search-Brand City-Miền Nam-10122025",
+      "name": "TheCity-hiển thị miền nam-26/08/26",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 1072517,
-      "clicks": 193,
-      "conversions": 6.5,
-      "cpa": 165003,
-      "ctr": 7.5
-    },
-    {
-      "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 1029852,
-      "clicks": 476,
-      "conversions": 36.1,
-      "cpa": 28528,
-      "ctr": 11.3
-    },
-    {
-      "name": "The City - Search-Brand City-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 371733,
-      "clicks": 88,
-      "conversions": 1.8,
-      "cpa": 206518,
-      "ctr": 9.48
+      "type": "Performance Max",
+      "spend": 1598735,
+      "clicks": 9633,
+      "conversions": 113.99,
+      "cpa": 14025,
+      "ctr": 10.47
     },
     {
       "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
@@ -256,6 +245,28 @@
       "ctr": 3.92
     },
     {
+      "name": "Search - Brand Mia - Miền Nam-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 1097540,
+      "clicks": 112,
+      "conversions": 3.0,
+      "cpa": 365847,
+      "ctr": 10.75
+    },
+    {
+      "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 986708,
+      "clicks": 574,
+      "conversions": 26.79,
+      "cpa": 36831,
+      "ctr": 11.38
+    },
+    {
       "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
       "brand": "The Mia",
       "account": "The Mia (958-066-7486)",
@@ -265,6 +276,17 @@
       "conversions": 16.0,
       "cpa": 52087,
       "ctr": 4.23
+    },
+    {
+      "name": "The City-Search-Brand City-Miền Nam-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 793382,
+      "clicks": 193,
+      "conversions": 3.0,
+      "cpa": 264461,
+      "ctr": 6.21
     },
     {
       "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
@@ -278,6 +300,17 @@
       "ctr": 4.55
     },
     {
+      "name": "The City - Search-Brand City-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 243374,
+      "clicks": 116,
+      "conversions": 1.0,
+      "cpa": 243374,
+      "ctr": 7.96
+    },
+    {
       "name": "Search - Brand Mia - Miền Bắc-10122025",
       "brand": "The Mia",
       "account": "The Mia (958-066-7486)",
@@ -287,130 +320,9 @@
       "conversions": 0.0,
       "cpa": 0,
       "ctr": 39.62
-    },
-    {
-      "name": "Search - Brand Mia - Miền Nam-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 1097540,
-      "clicks": 112,
-      "conversions": 3.0,
-      "cpa": 365847,
-      "ctr": 10.75
     }
   ],
   "w2": [
-    {
-      "name": "The City-Ghế VP-Search-Miền Nam-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 4443567,
-      "clicks": 275,
-      "conversions": 5.0,
-      "cpa": 888713,
-      "ctr": 1.43
-    },
-    {
-      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 3592565,
-      "clicks": 66,
-      "conversions": 5.5,
-      "cpa": 653194,
-      "ctr": 19.33
-    },
-    {
-      "name": "The CiTy_Remarketing_90D_9/2026",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Hiển thị",
-      "spend": 3507656,
-      "clicks": 8748,
-      "conversions": 289.4,
-      "cpa": 12120,
-      "ctr": 15.34
-    },
-    {
-      "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 2904824,
-      "clicks": 80,
-      "conversions": 4.7,
-      "cpa": 618048,
-      "ctr": 8.21
-    },
-    {
-      "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Performance Max",
-      "spend": 1920889,
-      "clicks": 10271,
-      "conversions": 286.6,
-      "cpa": 6702,
-      "ctr": 12.59
-    },
-    {
-      "name": "The City-Search-Brand City-Miền Nam-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 938452,
-      "clicks": 169,
-      "conversions": 5.7,
-      "cpa": 164641,
-      "ctr": 7.5
-    },
-    {
-      "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 901121,
-      "clicks": 416,
-      "conversions": 31.6,
-      "cpa": 28516,
-      "ctr": 11.3
-    },
-    {
-      "name": "The City - Search-Brand City-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 325267,
-      "clicks": 77,
-      "conversions": 1.6,
-      "cpa": 203292,
-      "ctr": 9.48
-    },
-    {
-      "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 13300,
-      "clicks": 3,
-      "conversions": 0.0,
-      "cpa": 0,
-      "ctr": 3.26
-    },
-    {
-      "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 39654,
-      "clicks": 2,
-      "conversions": 0.0,
-      "cpa": 0,
-      "ctr": 1.8
-    },
     {
       "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
       "brand": "The Mia",
@@ -421,6 +333,105 @@
       "conversions": 5.5,
       "cpa": 776328,
       "ctr": 6.59
+    },
+    {
+      "name": "The City-Ghế VP-Search-Miền Nam-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 3078559,
+      "clicks": 264,
+      "conversions": 5.0,
+      "cpa": 615712,
+      "ctr": 1.18
+    },
+    {
+      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 2321672,
+      "clicks": 69,
+      "conversions": 1.0,
+      "cpa": 2321672,
+      "ctr": 27.82
+    },
+    {
+      "name": "The CiTy_Remarketing_90D_9/2026",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Hiển thị",
+      "spend": 2261813,
+      "clicks": 5909,
+      "conversions": 173.0,
+      "cpa": 13074,
+      "ctr": 15.07
+    },
+    {
+      "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 1841286,
+      "clicks": 65,
+      "conversions": 1.0,
+      "cpa": 1841286,
+      "ctr": 9.8
+    },
+    {
+      "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Performance Max",
+      "spend": 1426243,
+      "clicks": 8287,
+      "conversions": 200.82,
+      "cpa": 7102,
+      "ctr": 11.87
+    },
+    {
+      "name": "TheCity-hiển thị miền nam-26/08/26",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Performance Max",
+      "spend": 1396762,
+      "clicks": 6491,
+      "conversions": 133.98,
+      "cpa": 10425,
+      "ctr": 10.62
+    },
+    {
+      "name": "Search - Brand Mia - Miền Nam-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 1116192,
+      "clicks": 96,
+      "conversions": 4.5,
+      "cpa": 248043,
+      "ctr": 12.37
+    },
+    {
+      "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 789781,
+      "clicks": 397,
+      "conversions": 19.0,
+      "cpa": 41567,
+      "ctr": 11.88
+    },
+    {
+      "name": "The City-Search-Brand City-Miền Nam-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 620874,
+      "clicks": 165,
+      "conversions": 7.0,
+      "cpa": 88696,
+      "ctr": 8.23
     },
     {
       "name": "Search - Brand Mia - Miền Bắc-10122025",
@@ -434,128 +445,40 @@
       "ctr": 22.05
     },
     {
-      "name": "Search - Brand Mia - Miền Nam-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 1116192,
-      "clicks": 96,
-      "conversions": 4.5,
-      "cpa": 248043,
-      "ctr": 12.37
-    }
-  ],
-  "w3": [
-    {
-      "name": "The City-Ghế VP-Search-Miền Nam-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 1904386,
-      "clicks": 118,
-      "conversions": 1.8,
-      "cpa": 1057992,
-      "ctr": 1.43
-    },
-    {
-      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 1539671,
-      "clicks": 28,
-      "conversions": 2.0,
-      "cpa": 769836,
-      "ctr": 19.33
-    },
-    {
-      "name": "The CiTy_Remarketing_90D_9/2026",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Hiển thị",
-      "spend": 1503281,
-      "clicks": 3749,
-      "conversions": 105.6,
-      "cpa": 14236,
-      "ctr": 15.34
-    },
-    {
-      "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 1244924,
-      "clicks": 34,
-      "conversions": 1.7,
-      "cpa": 732308,
-      "ctr": 8.21
-    },
-    {
-      "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Performance Max",
-      "spend": 823238,
-      "clicks": 4402,
-      "conversions": 104.6,
-      "cpa": 7870,
-      "ctr": 12.59
-    },
-    {
-      "name": "The City-Search-Brand City-Miền Nam-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 402194,
-      "clicks": 72,
-      "conversions": 2.1,
-      "cpa": 191521,
-      "ctr": 7.5
-    },
-    {
-      "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 386195,
-      "clicks": 178,
-      "conversions": 11.5,
-      "cpa": 33582,
-      "ctr": 11.3
-    },
-    {
       "name": "The City - Search-Brand City-Miền Bắc-10122025",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 139400,
-      "clicks": 33,
-      "conversions": 0.6,
-      "cpa": 232333,
-      "ctr": 9.48
-    },
-    {
-      "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 8937,
-      "clicks": 1,
+      "spend": 117208,
+      "clicks": 38,
       "conversions": 2.0,
-      "cpa": 4468,
-      "ctr": 0.6
+      "cpa": 58604,
+      "ctr": 8.68
     },
     {
       "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
       "brand": "The Mia",
       "account": "The Mia (958-066-7486)",
       "type": "Tìm kiếm",
-      "spend": 13269,
+      "spend": 39654,
       "clicks": 2,
-      "conversions": 1.0,
-      "cpa": 13269,
-      "ctr": 1.08
+      "conversions": 0.0,
+      "cpa": 0,
+      "ctr": 1.8
     },
+    {
+      "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 13300,
+      "clicks": 3,
+      "conversions": 0.0,
+      "cpa": 0,
+      "ctr": 3.26
+    }
+  ],
+  "w3": [
     {
       "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
       "brand": "The Mia",
@@ -566,6 +489,116 @@
       "conversions": 10.0,
       "cpa": 318483,
       "ctr": 5.35
+    },
+    {
+      "name": "The City-Ghế VP-Search-Miền Nam-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 2961371,
+      "clicks": 306,
+      "conversions": 1.0,
+      "cpa": 2961371,
+      "ctr": 1.14
+    },
+    {
+      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 2348567,
+      "clicks": 28,
+      "conversions": 2.0,
+      "cpa": 1174284,
+      "ctr": 9.49
+    },
+    {
+      "name": "The CiTy_Remarketing_90D_9/2026",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Hiển thị",
+      "spend": 2233274,
+      "clicks": 5031,
+      "conversions": 214.99,
+      "cpa": 10388,
+      "ctr": 17.33
+    },
+    {
+      "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 1838353,
+      "clicks": 80,
+      "conversions": 2.0,
+      "cpa": 919176,
+      "ctr": 6.07
+    },
+    {
+      "name": "The Mia - Video YTB - 19.11",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tạo nhu cầu (Demand Gen)",
+      "spend": 1547574,
+      "clicks": 2484,
+      "conversions": 0.0,
+      "cpa": 0,
+      "ctr": 3.76
+    },
+    {
+      "name": "Search - Brand Mia - Miền Nam-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 1436477,
+      "clicks": 121,
+      "conversions": 3.0,
+      "cpa": 478826,
+      "ctr": 10.82
+    },
+    {
+      "name": "TheCity-hiển thị miền nam-26/08/26",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Performance Max",
+      "spend": 1354127,
+      "clicks": 6086,
+      "conversions": 92.99,
+      "cpa": 14562,
+      "ctr": 9.95
+    },
+    {
+      "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Performance Max",
+      "spend": 1306504,
+      "clicks": 8658,
+      "conversions": 224.94,
+      "cpa": 5808,
+      "ctr": 15.19
+    },
+    {
+      "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 854029,
+      "clicks": 454,
+      "conversions": 16.0,
+      "cpa": 53377,
+      "ctr": 9.25
+    },
+    {
+      "name": "The City-Search-Brand City-Miền Nam-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 367800,
+      "clicks": 128,
+      "conversions": 5.0,
+      "cpa": 73560,
+      "ctr": 10.72
     },
     {
       "name": "Search - Brand Mia - Miền Bắc-10122025",
@@ -579,116 +612,182 @@
       "ctr": 16.67
     },
     {
-      "name": "Search - Brand Mia - Miền Nam-10122025",
+      "name": "The City - Search-Brand City-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 74424,
+      "clicks": 36,
+      "conversions": 0.0,
+      "cpa": 0,
+      "ctr": 11.36
+    },
+    {
+      "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
       "brand": "The Mia",
       "account": "The Mia (958-066-7486)",
       "type": "Tìm kiếm",
-      "spend": 1436477,
-      "clicks": 121,
+      "spend": 13269,
+      "clicks": 2,
+      "conversions": 0.0,
+      "cpa": 0,
+      "ctr": 1.08
+    },
+    {
+      "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 8937,
+      "clicks": 1,
       "conversions": 2.0,
-      "cpa": 718238,
-      "ctr": 10.82
+      "cpa": 4468,
+      "ctr": 0.6
+    }
+  ],
+  "w4": [
+    {
+      "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 5183087,
+      "clicks": 295,
+      "conversions": 20.0,
+      "cpa": 259154,
+      "ctr": 5.93
+    },
+    {
+      "name": "TheCity-hiển thị miền nam-26/08/26",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Performance Max",
+      "spend": 3251070,
+      "clicks": 15620,
+      "conversions": 231.49,
+      "cpa": 14044,
+      "ctr": 10.31
     },
     {
       "name": "The Mia - Video YTB - 19.11",
       "brand": "The Mia",
       "account": "The Mia (958-066-7486)",
-      "type": "Tạo nhu cầu",
-      "spend": 1549555,
-      "clicks": 2484,
+      "type": "Tạo nhu cầu (Demand Gen)",
+      "spend": 3248579,
+      "clicks": 3190,
       "conversions": 0.0,
       "cpa": 0,
-      "ctr": 3.75
-    }
-  ],
-  "w4": [
+      "ctr": 5.29
+    },
     {
       "name": "The City-Ghế VP-Search-Miền Nam-10122025",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 739524,
-      "clicks": 46,
-      "conversions": 0.3,
-      "cpa": 2465080,
+      "spend": 2964106,
+      "clicks": 437,
+      "conversions": 5.0,
+      "cpa": 592821,
       "ctr": 1.43
-    },
-    {
-      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 597896,
-      "clicks": 11,
-      "conversions": 0.3,
-      "cpa": 1992987,
-      "ctr": 19.33
     },
     {
       "name": "The CiTy_Remarketing_90D_9/2026",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Hiển thị",
-      "spend": 583765,
-      "clicks": 1456,
-      "conversions": 16.3,
-      "cpa": 35814,
-      "ctr": 15.34
+      "spend": 2384647,
+      "clicks": 5788,
+      "conversions": 216.51,
+      "cpa": 11014,
+      "ctr": 16.77
+    },
+    {
+      "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 2330419,
+      "clicks": 36,
+      "conversions": 2.0,
+      "cpa": 1165210,
+      "ctr": 8.43
     },
     {
       "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 483438,
-      "clicks": 13,
-      "conversions": 0.3,
-      "cpa": 1611460,
-      "ctr": 8.21
+      "spend": 2231115,
+      "clicks": 109,
+      "conversions": 2.0,
+      "cpa": 1115558,
+      "ctr": 4.56
+    },
+    {
+      "name": "Search - Brand Mia - Miền Nam-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 1517776,
+      "clicks": 104,
+      "conversions": 5.0,
+      "cpa": 303555,
+      "ctr": 8.04
     },
     {
       "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Performance Max",
-      "spend": 319686,
-      "clicks": 1709,
-      "conversions": 16.1,
-      "cpa": 19856,
-      "ctr": 12.59
-    },
-    {
-      "name": "The City-Search-Brand City-Miền Nam-10122025",
-      "brand": "The City",
-      "account": "Nguyễn Thành Long (563-582-4813)",
-      "type": "Tìm kiếm",
-      "spend": 156183,
-      "clicks": 28,
-      "conversions": 0.3,
-      "cpa": 520610,
-      "ctr": 7.5
+      "spend": 1395060,
+      "clicks": 8640,
+      "conversions": 223.98,
+      "cpa": 6229,
+      "ctr": 15.33
     },
     {
       "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 149970,
-      "clicks": 69,
-      "conversions": 1.8,
-      "cpa": 83317,
-      "ctr": 11.3
+      "spend": 652276,
+      "clicks": 398,
+      "conversions": 17.0,
+      "cpa": 38369,
+      "ctr": 9.9
     },
     {
-      "name": "The City - Search-Brand City-Miền Bắc-10122025",
+      "name": "The City-Search-Brand City-Miền Nam-10122025",
       "brand": "The City",
       "account": "Nguyễn Thành Long (563-582-4813)",
       "type": "Tìm kiếm",
-      "spend": 54133,
-      "clicks": 13,
-      "conversions": 0.1,
-      "cpa": 541330,
-      "ctr": 9.48
+      "spend": 609396,
+      "clicks": 163,
+      "conversions": 4.0,
+      "cpa": 152349,
+      "ctr": 11.33
+    },
+    {
+      "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 183654,
+      "clicks": 5,
+      "conversions": 3.0,
+      "cpa": 61218,
+      "ctr": 2.75
+    },
+    {
+      "name": "Search - Brand Mia - Miền Bắc-10122025",
+      "brand": "The Mia",
+      "account": "The Mia (958-066-7486)",
+      "type": "Tìm kiếm",
+      "spend": 107608,
+      "clicks": 43,
+      "conversions": 0.0,
+      "cpa": 0,
+      "ctr": 21.08
     },
     {
       "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
@@ -697,64 +796,20 @@
       "type": "Tìm kiếm",
       "spend": 94975,
       "clicks": 3,
-      "conversions": 16.0,
-      "cpa": 5936,
-      "ctr": 1.76
-    },
-    {
-      "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 164184,
-      "clicks": 2,
-      "conversions": 14.0,
-      "cpa": 11727,
-      "ctr": 1.42
-    },
-    {
-      "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 1341110,
-      "clicks": 41,
-      "conversions": 70.0,
-      "cpa": 19159,
-      "ctr": 6.07
-    },
-    {
-      "name": "Search - Brand Mia - Miền Bắc-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 48673,
-      "clicks": 11,
-      "conversions": 7.0,
-      "cpa": 6953,
-      "ctr": 10.78
-    },
-    {
-      "name": "Search - Brand Mia - Miền Nam-10122025",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tìm kiếm",
-      "spend": 398645,
-      "clicks": 22,
       "conversions": 1.0,
-      "cpa": 398645,
-      "ctr": 6.3
+      "cpa": 94975,
+      "ctr": 1.62
     },
     {
-      "name": "The Mia - Video YTB - 19.11",
-      "brand": "The Mia",
-      "account": "The Mia (958-066-7486)",
-      "type": "Tạo nhu cầu",
-      "spend": 587390,
-      "clicks": 618,
+      "name": "The City - Search-Brand City-Miền Bắc-10122025",
+      "brand": "The City",
+      "account": "Nguyễn Thành Long (563-582-4813)",
+      "type": "Tìm kiếm",
+      "spend": 70415,
+      "clicks": 32,
       "conversions": 0.0,
       "cpa": 0,
-      "ctr": 5.15
+      "ctr": 9.88
     }
   ]
 }

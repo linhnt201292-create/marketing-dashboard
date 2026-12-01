@@ -3,86 +3,110 @@
     {
       "name": "The Mia 2026-Lead-BV-Giải pháp tổng thể-Toàn quốc - 9.9.26",
       "brand": "THE MIA",
-      "spend": 5025317.0,
-      "clicks": 835,
-      "impressions": 35746,
-      "ctr": 2.335926,
-      "msgs": 73,
+      "spend": 5891305.0,
+      "clicks": 1025,
+      "impressions": 42549,
+      "ctr": 2.408987,
+      "msgs": 79,
       "leads": 5,
-      "total_conv": 78,
-      "cpa": 64427
+      "total_conv": 84,
+      "cpa": 70135
     },
     {
       "name": "RPB EDU- Phonebooth - Lead - Video - 9.9.26",
       "brand": "RPB EDU & PUBLIC",
-      "spend": 3989688.0,
-      "clicks": 882,
-      "impressions": 35617,
-      "ctr": 2.476346,
-      "msgs": 104,
-      "leads": 5,
-      "total_conv": 109,
-      "cpa": 36603
-    },
-    {
-      "name": "RPB EDU - Phonebooth - Lead - 23.10",
-      "brand": "RPB EDU & PUBLIC",
-      "spend": 3671657.0,
-      "clicks": 892,
-      "impressions": 36195,
-      "ctr": 2.464429,
-      "msgs": 41,
-      "leads": 5,
-      "total_conv": 46,
-      "cpa": 79819
+      "spend": 5082418.0,
+      "clicks": 1152,
+      "impressions": 46099,
+      "ctr": 2.49897,
+      "msgs": 127,
+      "leads": 6,
+      "total_conv": 133,
+      "cpa": 38214
     },
     {
       "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
       "brand": "THE MIA",
-      "spend": 3204767.0,
-      "clicks": 595,
-      "impressions": 12755,
-      "ctr": 4.664837,
+      "spend": 4006588.0,
+      "clicks": 749,
+      "impressions": 16442,
+      "ctr": 4.555407,
       "msgs": 44,
+      "leads": 6,
+      "total_conv": 50,
+      "cpa": 80132
+    },
+    {
+      "name": "RPB EDU - Phonebooth - Lead - 23.10",
+      "brand": "RPB EDU & PUBLIC",
+      "spend": 3852742.0,
+      "clicks": 932,
+      "impressions": 38261,
+      "ctr": 2.435901,
+      "msgs": 36,
       "leads": 5,
-      "total_conv": 49,
-      "cpa": 65403
+      "total_conv": 41,
+      "cpa": 93969
     },
     {
       "name": "TheCity - Combo ghế - Lead - 21.10.26",
       "brand": "THE CITY",
-      "spend": 2466552.0,
-      "clicks": 507,
-      "impressions": 17883,
-      "ctr": 2.835095,
-      "msgs": 60,
-      "leads": 1,
-      "total_conv": 61,
-      "cpa": 40435
-    },
-    {
-      "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
-      "brand": "THE MIA",
-      "spend": 2461034.0,
-      "clicks": 291,
-      "impressions": 11944,
-      "ctr": 2.43637,
-      "msgs": 28,
-      "leads": 1,
-      "total_conv": 29,
-      "cpa": 84863
+      "spend": 3030657.0,
+      "clicks": 645,
+      "impressions": 23601,
+      "ctr": 2.732935,
+      "msgs": 72,
+      "leads": 3,
+      "total_conv": 75,
+      "cpa": 40409
     },
     {
       "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
       "brand": "RPB EDU & PUBLIC",
-      "spend": 2411088.0,
-      "clicks": 454,
-      "impressions": 19304,
-      "ctr": 2.351844,
-      "msgs": 39,
+      "spend": 2657935.0,
+      "clicks": 516,
+      "impressions": 21469,
+      "ctr": 2.403465,
+      "msgs": 37,
       "leads": 2,
-      "total_conv": 41,
-      "cpa": 58807
+      "total_conv": 39,
+      "cpa": 68152
+    },
+    {
+      "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
+      "brand": "THE MIA",
+      "spend": 2591930.0,
+      "clicks": 297,
+      "impressions": 12427,
+      "ctr": 2.389957,
+      "msgs": 23,
+      "leads": 1,
+      "total_conv": 24,
+      "cpa": 107997
+    },
+    {
+      "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
+      "brand": "THE CITY",
+      "spend": 2127558.0,
+      "clicks": 754,
+      "impressions": 17307,
+      "ctr": 4.356619,
+      "msgs": 68,
+      "leads": 8,
+      "total_conv": 76,
+      "cpa": 27994
+    },
+    {
+      "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
+      "brand": "RPB EDU & PUBLIC",
+      "spend": 2069506.0,
+      "clicks": 604,
+      "impressions": 17922,
+      "ctr": 3.37016,
+      "msgs": 76,
+      "leads": 3,
+      "total_conv": 79,
+      "cpa": 26196
     },
     {
       "name": "RPB EDU - Phone.Cora.Vinuni - Lead - 15.10.26",
@@ -91,94 +115,94 @@
       "clicks": 516,
       "impressions": 13843,
       "ctr": 3.727516,
-      "msgs": 83,
+      "msgs": 66,
       "leads": 10,
-      "total_conv": 93,
-      "cpa": 17948
-    },
-    {
-      "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
-      "brand": "THE CITY",
-      "spend": 1647339.0,
-      "clicks": 644,
-      "impressions": 12049,
-      "ctr": 5.344842,
-      "msgs": 71,
-      "leads": 8,
-      "total_conv": 79,
-      "cpa": 20852
-    },
-    {
-      "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
-      "brand": "RPB EDU & PUBLIC",
-      "spend": 1624259.0,
-      "clicks": 488,
-      "impressions": 14503,
-      "ctr": 3.364821,
-      "msgs": 72,
-      "leads": 2,
-      "total_conv": 74,
-      "cpa": 21949
-    },
-    {
-      "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
-      "brand": "RPB EDU & PUBLIC",
-      "spend": 1233685.0,
-      "clicks": 517,
-      "impressions": 10480,
-      "ctr": 4.933206,
-      "msgs": 59,
-      "leads": 4,
-      "total_conv": 63,
-      "cpa": 19582
-    },
-    {
-      "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
-      "brand": "RPB EDU & PUBLIC",
-      "spend": 1231136.0,
-      "clicks": 274,
-      "impressions": 11066,
-      "ctr": 2.476053,
-      "msgs": 31,
-      "leads": 3,
-      "total_conv": 34,
-      "cpa": 36210
+      "total_conv": 76,
+      "cpa": 21963
     },
     {
       "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
       "brand": "THE CITY",
-      "spend": 1227753.0,
-      "clicks": 503,
-      "impressions": 9242,
-      "ctr": 5.442545,
+      "spend": 1518908.0,
+      "clicks": 615,
+      "impressions": 11193,
+      "ctr": 5.494505,
       "msgs": 24,
       "leads": 4,
       "total_conv": 28,
-      "cpa": 43848
+      "cpa": 54247
     },
     {
-      "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
-      "brand": "THE CITY",
-      "spend": 1223068.0,
-      "clicks": 170,
-      "impressions": 8409,
-      "ctr": 2.021643,
-      "msgs": 17,
-      "leads": 1,
-      "total_conv": 18,
-      "cpa": 67948
+      "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
+      "brand": "RPB EDU & PUBLIC",
+      "spend": 1509551.0,
+      "clicks": 335,
+      "impressions": 14072,
+      "ctr": 2.380614,
+      "msgs": 38,
+      "leads": 3,
+      "total_conv": 41,
+      "cpa": 36818
     },
     {
       "name": "TheCity - PhoneBooth - Lead - 27.08.26",
       "brand": "THE CITY",
-      "spend": 1217463.0,
-      "clicks": 252,
-      "impressions": 12970,
-      "ctr": 1.942945,
+      "spend": 1505170.0,
+      "clicks": 334,
+      "impressions": 16149,
+      "ctr": 2.06824,
+      "msgs": 24,
+      "leads": 4,
+      "total_conv": 28,
+      "cpa": 53756
+    },
+    {
+      "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
+      "brand": "RPB EDU & PUBLIC",
+      "spend": 1502299.0,
+      "clicks": 638,
+      "impressions": 12966,
+      "ctr": 4.920561,
+      "msgs": 59,
+      "leads": 4,
+      "total_conv": 63,
+      "cpa": 23846
+    },
+    {
+      "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
+      "brand": "THE CITY",
+      "spend": 1286371.0,
+      "clicks": 184,
+      "impressions": 8876,
+      "ctr": 2.073006,
       "msgs": 14,
       "leads": 2,
       "total_conv": 16,
-      "cpa": 76091
+      "cpa": 80398
+    },
+    {
+      "name": "TheCity - Giải pháp - 18.11",
+      "brand": "THE CITY",
+      "spend": 1223447.0,
+      "clicks": 150,
+      "impressions": 11991,
+      "ctr": 1.250938,
+      "msgs": 11,
+      "leads": 0,
+      "total_conv": 11,
+      "cpa": 111222
+    },
+    {
+      "name": "RPB - BLACK FRIDAY - 17.11.26",
+      "brand": "Khác",
+      "spend": 875239.0,
+      "clicks": 120,
+      "impressions": 3728,
+      "ctr": 3.218884,
+      "msgs": 12,
+      "leads": 1,
+      "total_conv": 13,
+      "cpa": 67326
     },
     {
       "name": "RPB EDU -  Page City Athome - GHẾ NÂNG HẠ MOTO II - Lead - 2.10.26",
@@ -187,10 +211,10 @@
       "clicks": 385,
       "impressions": 6576,
       "ctr": 5.854623,
-      "msgs": 47,
+      "msgs": 42,
       "leads": 2,
-      "total_conv": 49,
-      "cpa": 17419
+      "total_conv": 44,
+      "cpa": 19399
     },
     {
       "name": "The Mia - Ghế lãnh đạo - 2.11",
@@ -205,40 +229,28 @@
       "cpa": 49367
     },
     {
-      "name": "RPB - BLACK FRIDAY - 17.11.26",
-      "brand": "Khác",
-      "spend": 677355.0,
-      "clicks": 92,
-      "impressions": 2836,
-      "ctr": 3.244006,
-      "msgs": 12,
-      "leads": 1,
-      "total_conv": 13,
-      "cpa": 52104
-    },
-    {
-      "name": "TheCity - Giải pháp - 18.11",
-      "brand": "THE CITY",
-      "spend": 672803.0,
-      "clicks": 89,
-      "impressions": 5415,
-      "ctr": 1.643583,
-      "msgs": 9,
-      "leads": 0,
-      "total_conv": 9,
-      "cpa": 74756
-    },
-    {
       "name": "RPB EDU -  Page City Athome - Ghế Rooky - Lead - 15.9.26",
       "brand": "THE CITY",
       "spend": 607003.0,
       "clicks": 135,
       "impressions": 4296,
       "ctr": 3.142458,
-      "msgs": 27,
+      "msgs": 25,
       "leads": 1,
-      "total_conv": 28,
-      "cpa": 21679
+      "total_conv": 26,
+      "cpa": 23346
+    },
+    {
+      "name": "The Mia - Set up văn phòng - Lead - 26.11",
+      "brand": "THE MIA",
+      "spend": 499541.0,
+      "clicks": 215,
+      "impressions": 3600,
+      "ctr": 5.972222,
+      "msgs": 13,
+      "leads": 1,
+      "total_conv": 14,
+      "cpa": 35682
     },
     {
       "name": "RPB EDU - The City Athome - Rooky - 3.11",
@@ -247,10 +259,10 @@
       "clicks": 77,
       "impressions": 3230,
       "ctr": 2.383901,
-      "msgs": 7,
+      "msgs": 6,
       "leads": 1,
-      "total_conv": 8,
-      "cpa": 57866
+      "total_conv": 7,
+      "cpa": 66133
     },
     {
       "name": "TheCity - Airblade - Lead - 27.08.26",
@@ -259,10 +271,10 @@
       "clicks": 114,
       "impressions": 4510,
       "ctr": 2.527716,
-      "msgs": 13,
+      "msgs": 11,
       "leads": 1,
-      "total_conv": 14,
-      "cpa": 30706
+      "total_conv": 12,
+      "cpa": 35824
     },
     {
       "name": "TheCity - WESLEY - Lead - 11.9.26",
@@ -271,10 +283,10 @@
       "clicks": 153,
       "impressions": 2532,
       "ctr": 6.042654,
-      "msgs": 22,
+      "msgs": 16,
       "leads": 0,
-      "total_conv": 22,
-      "cpa": 19235
+      "total_conv": 16,
+      "cpa": 26449
     },
     {
       "name": "TheCity - Sigis - Lead - 27.08.26",
@@ -283,10 +295,10 @@
       "clicks": 99,
       "impressions": 2960,
       "ctr": 3.344595,
-      "msgs": 15,
+      "msgs": 13,
       "leads": 0,
-      "total_conv": 15,
-      "cpa": 27691
+      "total_conv": 13,
+      "cpa": 31951
     },
     {
       "name": "RPB EDU - The City athome - Ghế Rooky Voucher - 22.10",
@@ -295,10 +307,46 @@
       "clicks": 62,
       "impressions": 2140,
       "ctr": 2.897196,
-      "msgs": 9,
+      "msgs": 7,
       "leads": 0,
-      "total_conv": 9,
-      "cpa": 35893
+      "total_conv": 7,
+      "cpa": 46149
+    },
+    {
+      "name": "The Mia - Branding - Thurplay - 25.11",
+      "brand": "THE MIA",
+      "spend": 257829.0,
+      "clicks": 9,
+      "impressions": 3895,
+      "ctr": 0.231065,
+      "msgs": 0,
+      "leads": 0,
+      "total_conv": 0,
+      "cpa": 0
+    },
+    {
+      "name": "TheCity - Ghế Robotic - 26.11",
+      "brand": "THE CITY",
+      "spend": 252115.0,
+      "clicks": 160,
+      "impressions": 3411,
+      "ctr": 4.690707,
+      "msgs": 17,
+      "leads": 1,
+      "total_conv": 18,
+      "cpa": 14006
+    },
+    {
+      "name": "TheCity - Phonebooth - 27.11",
+      "brand": "THE CITY",
+      "spend": 201510.0,
+      "clicks": 18,
+      "impressions": 1486,
+      "ctr": 1.211306,
+      "msgs": 2,
+      "leads": 1,
+      "total_conv": 3,
+      "cpa": 67170
     },
     {
       "name": "The Mia - Ghế Boss I - Lead - 31.10",
@@ -313,16 +361,28 @@
       "cpa": 159247
     },
     {
+      "name": "The Mia - Set up văn phòng - Tương tác - 26.11",
+      "brand": "THE MIA",
+      "spend": 139806.0,
+      "clicks": 55,
+      "impressions": 18699,
+      "ctr": 0.294133,
+      "msgs": 0,
+      "leads": 0,
+      "total_conv": 0,
+      "cpa": 0
+    },
+    {
       "name": "TheCity - Giải pháp - Lead - 13.11",
       "brand": "THE CITY",
       "spend": 75036.0,
       "clicks": 15,
       "impressions": 454,
       "ctr": 3.303965,
-      "msgs": 2,
+      "msgs": 1,
       "leads": 0,
-      "total_conv": 2,
-      "cpa": 37518
+      "total_conv": 1,
+      "cpa": 75036
     }
   ],
   "w1": [
@@ -333,10 +393,10 @@
       "clicks": 305,
       "impressions": 14531,
       "ctr": 2.098961,
-      "msgs": 12,
+      "msgs": 10,
       "leads": 3,
-      "total_conv": 15,
-      "cpa": 135448
+      "total_conv": 13,
+      "cpa": 156286
     },
     {
       "name": "RPB EDU - Phone.Cora.Vinuni - Lead - 15.10.26",
@@ -345,10 +405,10 @@
       "clicks": 501,
       "impressions": 13261,
       "ctr": 3.777996,
-      "msgs": 82,
+      "msgs": 65,
       "leads": 10,
-      "total_conv": 92,
-      "cpa": 16894
+      "total_conv": 75,
+      "cpa": 20723
     },
     {
       "name": "RPB EDU - Phonebooth - Lead - 23.10",
@@ -369,10 +429,10 @@
       "clicks": 219,
       "impressions": 9259,
       "ctr": 2.365266,
-      "msgs": 29,
+      "msgs": 24,
       "leads": 3,
-      "total_conv": 32,
-      "cpa": 37028
+      "total_conv": 27,
+      "cpa": 43885
     },
     {
       "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
@@ -393,10 +453,10 @@
       "clicks": 142,
       "impressions": 6191,
       "ctr": 2.293652,
-      "msgs": 13,
+      "msgs": 9,
       "leads": 1,
-      "total_conv": 14,
-      "cpa": 57599
+      "total_conv": 10,
+      "cpa": 80638
     },
     {
       "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
@@ -405,10 +465,10 @@
       "clicks": 129,
       "impressions": 5505,
       "ctr": 2.343324,
-      "msgs": 17,
+      "msgs": 14,
       "leads": 1,
-      "total_conv": 18,
-      "cpa": 43575
+      "total_conv": 15,
+      "cpa": 52290
     },
     {
       "name": "TheCity - Combo ghế - Lead - 21.10.26",
@@ -417,10 +477,10 @@
       "clicks": 155,
       "impressions": 5556,
       "ctr": 2.789777,
-      "msgs": 19,
+      "msgs": 14,
       "leads": 0,
-      "total_conv": 19,
-      "cpa": 40606
+      "total_conv": 14,
+      "cpa": 55108
     },
     {
       "name": "The Mia - Ghế lãnh đạo - 2.11",
@@ -441,10 +501,10 @@
       "clicks": 75,
       "impressions": 3111,
       "ctr": 2.4108,
-      "msgs": 7,
+      "msgs": 6,
       "leads": 1,
-      "total_conv": 8,
-      "cpa": 54255
+      "total_conv": 7,
+      "cpa": 62006
     },
     {
       "name": "RPB EDU -  Page City Athome - GHẾ NÂNG HẠ MOTO II - Lead - 2.10.26",
@@ -453,10 +513,10 @@
       "clicks": 200,
       "impressions": 3326,
       "ctr": 6.013229,
-      "msgs": 27,
+      "msgs": 24,
       "leads": 2,
-      "total_conv": 29,
-      "cpa": 13926
+      "total_conv": 26,
+      "cpa": 15533
     },
     {
       "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
@@ -477,10 +537,10 @@
       "clicks": 160,
       "impressions": 3042,
       "ctr": 5.259698,
-      "msgs": 23,
+      "msgs": 22,
       "leads": 2,
-      "total_conv": 25,
-      "cpa": 15927
+      "total_conv": 24,
+      "cpa": 16591
     },
     {
       "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
@@ -489,10 +549,10 @@
       "clicks": 84,
       "impressions": 3556,
       "ctr": 2.362205,
-      "msgs": 4,
+      "msgs": 3,
       "leads": 0,
-      "total_conv": 4,
-      "cpa": 99235
+      "total_conv": 3,
+      "cpa": 132313
     },
     {
       "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
@@ -501,10 +561,10 @@
       "clicks": 196,
       "impressions": 3639,
       "ctr": 5.386095,
-      "msgs": 7,
+      "msgs": 6,
       "leads": 2,
-      "total_conv": 9,
-      "cpa": 43997
+      "total_conv": 8,
+      "cpa": 49496
     },
     {
       "name": "TheCity - Airblade - Lead - 27.08.26",
@@ -513,10 +573,10 @@
       "clicks": 107,
       "impressions": 4219,
       "ctr": 2.536146,
-      "msgs": 11,
+      "msgs": 10,
       "leads": 0,
-      "total_conv": 11,
-      "cpa": 35419
+      "total_conv": 10,
+      "cpa": 38961
     },
     {
       "name": "TheCity - Sigis - Lead - 27.08.26",
@@ -525,10 +585,10 @@
       "clicks": 97,
       "impressions": 2825,
       "ctr": 3.433628,
-      "msgs": 15,
+      "msgs": 13,
       "leads": 0,
-      "total_conv": 15,
-      "cpa": 25871
+      "total_conv": 13,
+      "cpa": 29851
     },
     {
       "name": "TheCity - WESLEY - Lead - 11.9.26",
@@ -537,10 +597,10 @@
       "clicks": 141,
       "impressions": 2338,
       "ctr": 6.030796,
-      "msgs": 21,
+      "msgs": 15,
       "leads": 0,
-      "total_conv": 21,
-      "cpa": 18465
+      "total_conv": 15,
+      "cpa": 25850
     },
     {
       "name": "TheCity - PhoneBooth - Lead - 27.08.26",
@@ -561,10 +621,10 @@
       "clicks": 128,
       "impressions": 3700,
       "ctr": 3.459459,
-      "msgs": 16,
+      "msgs": 14,
       "leads": 1,
-      "total_conv": 17,
-      "cpa": 22636
+      "total_conv": 15,
+      "cpa": 25654
     },
     {
       "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
@@ -573,10 +633,10 @@
       "clicks": 246,
       "impressions": 2985,
       "ctr": 8.241206,
-      "msgs": 20,
+      "msgs": 18,
       "leads": 2,
-      "total_conv": 22,
-      "cpa": 15958
+      "total_conv": 20,
+      "cpa": 17554
     },
     {
       "name": "RPB EDU - The City athome - Ghế Rooky Voucher - 22.10",
@@ -585,10 +645,10 @@
       "clicks": 62,
       "impressions": 2140,
       "ctr": 2.897196,
-      "msgs": 9,
+      "msgs": 7,
       "leads": 0,
-      "total_conv": 9,
-      "cpa": 35893
+      "total_conv": 7,
+      "cpa": 46149
     },
     {
       "name": "The Mia - Ghế Boss I - Lead - 31.10",
@@ -611,10 +671,10 @@
       "clicks": 196,
       "impressions": 8868,
       "ctr": 2.210194,
-      "msgs": 23,
+      "msgs": 13,
       "leads": 2,
-      "total_conv": 25,
-      "cpa": 62558
+      "total_conv": 15,
+      "cpa": 104263
     },
     {
       "name": "RPB EDU- Phonebooth - Lead - Video - 9.9.26",
@@ -623,10 +683,10 @@
       "clicks": 232,
       "impressions": 9691,
       "ctr": 2.393974,
-      "msgs": 36,
+      "msgs": 32,
       "leads": 2,
-      "total_conv": 38,
-      "cpa": 27615
+      "total_conv": 34,
+      "cpa": 30864
     },
     {
       "name": "RPB EDU - Phonebooth - Lead - 23.10",
@@ -635,10 +695,10 @@
       "clicks": 178,
       "impressions": 8153,
       "ctr": 2.183245,
-      "msgs": 10,
+      "msgs": 8,
       "leads": 1,
-      "total_conv": 11,
-      "cpa": 92320
+      "total_conv": 9,
+      "cpa": 112836
     },
     {
       "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
@@ -647,10 +707,10 @@
       "clicks": 169,
       "impressions": 3368,
       "ctr": 5.017815,
-      "msgs": 14,
+      "msgs": 11,
       "leads": 1,
-      "total_conv": 15,
-      "cpa": 61571
+      "total_conv": 12,
+      "cpa": 76964
     },
     {
       "name": "TheCity - Combo ghế - Lead - 21.10.26",
@@ -659,10 +719,10 @@
       "clicks": 130,
       "impressions": 4689,
       "ctr": 2.772446,
-      "msgs": 10,
+      "msgs": 8,
       "leads": 0,
-      "total_conv": 10,
-      "cpa": 73071
+      "total_conv": 8,
+      "cpa": 91338
     },
     {
       "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
@@ -683,10 +743,10 @@
       "clicks": 121,
       "impressions": 5806,
       "ctr": 2.084051,
-      "msgs": 6,
+      "msgs": 5,
       "leads": 1,
-      "total_conv": 7,
-      "cpa": 98084
+      "total_conv": 6,
+      "cpa": 114432
     },
     {
       "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
@@ -695,10 +755,10 @@
       "clicks": 214,
       "impressions": 3843,
       "ctr": 5.568566,
-      "msgs": 25,
+      "msgs": 21,
       "leads": 0,
-      "total_conv": 25,
-      "cpa": 22527
+      "total_conv": 21,
+      "cpa": 26818
     },
     {
       "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
@@ -707,10 +767,10 @@
       "clicks": 143,
       "impressions": 3912,
       "ctr": 3.655419,
-      "msgs": 25,
+      "msgs": 21,
       "leads": 1,
-      "total_conv": 26,
-      "cpa": 18604
+      "total_conv": 22,
+      "cpa": 21986
     },
     {
       "name": "RPB EDU -  Page City Athome - Ghế Rooky - Lead - 15.9.26",
@@ -719,10 +779,10 @@
       "clicks": 101,
       "impressions": 2952,
       "ctr": 3.421409,
-      "msgs": 23,
+      "msgs": 21,
       "leads": 0,
-      "total_conv": 23,
-      "cpa": 18614
+      "total_conv": 21,
+      "cpa": 20387
     },
     {
       "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
@@ -743,10 +803,10 @@
       "clicks": 148,
       "impressions": 2589,
       "ctr": 5.716493,
-      "msgs": 16,
+      "msgs": 15,
       "leads": 0,
-      "total_conv": 16,
-      "cpa": 22583
+      "total_conv": 15,
+      "cpa": 24088
     },
     {
       "name": "TheCity - PhoneBooth - Lead - 27.08.26",
@@ -767,10 +827,10 @@
       "clicks": 38,
       "impressions": 2010,
       "ctr": 1.890547,
-      "msgs": 8,
+      "msgs": 6,
       "leads": 1,
-      "total_conv": 9,
-      "cpa": 39899
+      "total_conv": 7,
+      "cpa": 51299
     },
     {
       "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
@@ -779,10 +839,10 @@
       "clicks": 139,
       "impressions": 3133,
       "ctr": 4.436642,
-      "msgs": 11,
+      "msgs": 8,
       "leads": 2,
-      "total_conv": 13,
-      "cpa": 27534
+      "total_conv": 10,
+      "cpa": 35794
     },
     {
       "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
@@ -791,10 +851,10 @@
       "clicks": 69,
       "impressions": 3224,
       "ctr": 2.140199,
-      "msgs": 7,
+      "msgs": 6,
       "leads": 1,
-      "total_conv": 8,
-      "cpa": 43872
+      "total_conv": 7,
+      "cpa": 50139
     },
     {
       "name": "RPB EDU - Phone.Cora.Vinuni - Lead - 15.10.26",
@@ -815,10 +875,10 @@
       "clicks": 15,
       "impressions": 454,
       "ctr": 3.303965,
-      "msgs": 2,
+      "msgs": 1,
       "leads": 0,
-      "total_conv": 2,
-      "cpa": 37518
+      "total_conv": 1,
+      "cpa": 75036
     },
     {
       "name": "TheCity - Airblade - Lead - 27.08.26",
@@ -827,10 +887,10 @@
       "clicks": 7,
       "impressions": 291,
       "ctr": 2.405498,
-      "msgs": 2,
+      "msgs": 1,
       "leads": 1,
-      "total_conv": 3,
-      "cpa": 13424
+      "total_conv": 2,
+      "cpa": 20136
     },
     {
       "name": "TheCity - WESLEY - Lead - 11.9.26",
@@ -889,10 +949,10 @@
       "clicks": 303,
       "impressions": 11315,
       "ctr": 2.677861,
-      "msgs": 29,
+      "msgs": 27,
       "leads": 0,
-      "total_conv": 29,
-      "cpa": 42589
+      "total_conv": 27,
+      "cpa": 45743
     },
     {
       "name": "The Mia 2026-Lead-BV-Giải pháp tổng thể-Toàn quốc - 9.9.26",
@@ -901,10 +961,10 @@
       "clicks": 259,
       "impressions": 9631,
       "ctr": 2.689233,
-      "msgs": 30,
+      "msgs": 27,
       "leads": 0,
-      "total_conv": 30,
-      "cpa": 35297
+      "total_conv": 27,
+      "cpa": 39219
     },
     {
       "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
@@ -913,10 +973,10 @@
       "clicks": 196,
       "impressions": 3608,
       "ctr": 5.432373,
-      "msgs": 15,
+      "msgs": 10,
       "leads": 2,
-      "total_conv": 17,
-      "cpa": 61657
+      "total_conv": 12,
+      "cpa": 87348
     },
     {
       "name": "RPB EDU - Phonebooth - Lead - 23.10",
@@ -925,10 +985,10 @@
       "clicks": 312,
       "impressions": 8083,
       "ctr": 3.859953,
-      "msgs": 18,
+      "msgs": 16,
       "leads": 0,
-      "total_conv": 18,
-      "cpa": 56173
+      "total_conv": 16,
+      "cpa": 63194
     },
     {
       "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
@@ -937,10 +997,10 @@
       "clicks": 141,
       "impressions": 5485,
       "ctr": 2.570647,
-      "msgs": 10,
+      "msgs": 8,
       "leads": 0,
-      "total_conv": 10,
-      "cpa": 68824
+      "total_conv": 8,
+      "cpa": 86030
     },
     {
       "name": "TheCity - Combo ghế - Lead - 21.10.26",
@@ -949,10 +1009,10 @@
       "clicks": 137,
       "impressions": 5158,
       "ctr": 2.656068,
-      "msgs": 18,
+      "msgs": 17,
       "leads": 1,
-      "total_conv": 19,
-      "cpa": 35415
+      "total_conv": 18,
+      "cpa": 37383
     },
     {
       "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
@@ -961,10 +1021,10 @@
       "clicks": 57,
       "impressions": 1750,
       "ctr": 3.257143,
-      "msgs": 9,
+      "msgs": 8,
       "leads": 0,
-      "total_conv": 9,
-      "cpa": 72435
+      "total_conv": 8,
+      "cpa": 81490
     },
     {
       "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
@@ -973,10 +1033,10 @@
       "clicks": 154,
       "impressions": 3993,
       "ctr": 3.856749,
-      "msgs": 23,
+      "msgs": 15,
       "leads": 6,
-      "total_conv": 29,
-      "cpa": 19201
+      "total_conv": 21,
+      "cpa": 26516
     },
     {
       "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
@@ -985,10 +1045,10 @@
       "clicks": 168,
       "impressions": 5203,
       "ctr": 3.228906,
-      "msgs": 25,
+      "msgs": 24,
       "leads": 0,
-      "total_conv": 25,
-      "cpa": 20856
+      "total_conv": 24,
+      "cpa": 21725
     },
     {
       "name": "RPB - BLACK FRIDAY - 17.11.26",
@@ -1009,10 +1069,10 @@
       "clicks": 49,
       "impressions": 2611,
       "ctr": 1.876676,
-      "msgs": 6,
+      "msgs": 5,
       "leads": 0,
-      "total_conv": 6,
-      "cpa": 71946
+      "total_conv": 5,
+      "cpa": 86335
     },
     {
       "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
@@ -1021,10 +1081,10 @@
       "clicks": 139,
       "impressions": 2467,
       "ctr": 5.634374,
-      "msgs": 11,
+      "msgs": 9,
       "leads": 2,
-      "total_conv": 13,
-      "cpa": 26132
+      "total_conv": 11,
+      "cpa": 30883
     },
     {
       "name": "TheCity - PhoneBooth - Lead - 27.08.26",
@@ -1069,10 +1129,10 @@
       "clicks": 161,
       "impressions": 2924,
       "ctr": 5.506156,
-      "msgs": 18,
+      "msgs": 15,
       "leads": 0,
-      "total_conv": 18,
-      "cpa": 17651
+      "total_conv": 15,
+      "cpa": 21181
     },
     {
       "name": "RPB EDU -  Page City Athome - Ghế Rooky - Lead - 15.9.26",
@@ -1093,204 +1153,264 @@
       "clicks": 37,
       "impressions": 661,
       "ctr": 5.597579,
-      "msgs": 4,
+      "msgs": 3,
       "leads": 0,
-      "total_conv": 4,
-      "cpa": 22092
+      "total_conv": 3,
+      "cpa": 29456
     }
   ],
   "w4": [
     {
       "name": "RPB EDU- Phonebooth - Lead - Video - 9.9.26",
       "brand": "RPB EDU & PUBLIC",
-      "spend": 520360.0,
-      "clicks": 128,
-      "impressions": 5352,
-      "ctr": 2.391629,
-      "msgs": 10,
-      "leads": 0,
-      "total_conv": 10,
-      "cpa": 52036
-    },
-    {
-      "name": "RPB EDU - Phonebooth - Lead - 23.10",
-      "brand": "RPB EDU & PUBLIC",
-      "spend": 416548.0,
-      "clicks": 88,
-      "impressions": 4591,
-      "ctr": 1.916794,
-      "msgs": 5,
+      "spend": 1613090.0,
+      "clicks": 398,
+      "impressions": 15834,
+      "ctr": 2.513578,
+      "msgs": 44,
       "leads": 1,
-      "total_conv": 6,
-      "cpa": 69425
-    },
-    {
-      "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
-      "brand": "THE MIA",
-      "spend": 409552.0,
-      "clicks": 73,
-      "impressions": 1782,
-      "ctr": 4.096521,
-      "msgs": 3,
-      "leads": 0,
-      "total_conv": 3,
-      "cpa": 136517
+      "total_conv": 45,
+      "cpa": 35846
     },
     {
       "name": "The Mia 2026-Lead-BV-Giải pháp tổng thể-Toàn quốc - 9.9.26",
       "brand": "THE MIA",
-      "spend": 370735.0,
-      "clicks": 75,
-      "impressions": 2716,
-      "ctr": 2.761414,
-      "msgs": 8,
+      "spend": 1236723.0,
+      "clicks": 265,
+      "impressions": 9519,
+      "ctr": 2.783906,
+      "msgs": 29,
       "leads": 0,
-      "total_conv": 8,
-      "cpa": 46342
+      "total_conv": 29,
+      "cpa": 42646
+    },
+    {
+      "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
+      "brand": "THE MIA",
+      "spend": 1211373.0,
+      "clicks": 227,
+      "impressions": 5469,
+      "ctr": 4.150667,
+      "msgs": 11,
+      "leads": 1,
+      "total_conv": 12,
+      "cpa": 100948
     },
     {
       "name": "TheCity - Combo ghế - Lead - 21.10.26",
       "brand": "THE CITY",
-      "spend": 291442.0,
-      "clicks": 85,
-      "impressions": 2480,
-      "ctr": 3.427419,
-      "msgs": 13,
-      "leads": 0,
-      "total_conv": 13,
-      "cpa": 22419
-    },
-    {
-      "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
-      "brand": "THE MIA",
-      "spend": 278211.0,
-      "clicks": 23,
-      "impressions": 1001,
-      "ctr": 2.297702,
-      "msgs": 2,
-      "leads": 0,
-      "total_conv": 2,
-      "cpa": 139106
-    },
-    {
-      "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
-      "brand": "RPB EDU & PUBLIC",
-      "spend": 251906.0,
-      "clicks": 63,
-      "impressions": 2508,
-      "ctr": 2.511962,
-      "msgs": 6,
-      "leads": 0,
-      "total_conv": 6,
-      "cpa": 41984
+      "spend": 855547.0,
+      "clicks": 223,
+      "impressions": 8198,
+      "ctr": 2.720176,
+      "msgs": 33,
+      "leads": 2,
+      "total_conv": 35,
+      "cpa": 24444
     },
     {
       "name": "TheCity - Giải pháp - 18.11",
       "brand": "THE CITY",
-      "spend": 241130.0,
-      "clicks": 40,
-      "impressions": 2804,
-      "ctr": 1.426534,
-      "msgs": 3,
+      "spend": 791774.0,
+      "clicks": 101,
+      "impressions": 9380,
+      "ctr": 1.076759,
+      "msgs": 6,
       "leads": 0,
-      "total_conv": 3,
-      "cpa": 80377
+      "total_conv": 6,
+      "cpa": 131962
     },
     {
       "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
       "brand": "RPB EDU & PUBLIC",
-      "spend": 234653.0,
-      "clicks": 49,
-      "impressions": 1695,
-      "ctr": 2.890855,
-      "msgs": 6,
-      "leads": 0,
-      "total_conv": 6,
-      "cpa": 39109
-    },
-    {
-      "name": "RPB - BLACK FRIDAY - 17.11.26",
-      "brand": "Khác",
-      "spend": 218760.0,
-      "clicks": 23,
-      "impressions": 827,
-      "ctr": 2.781137,
-      "msgs": 4,
-      "leads": 0,
-      "total_conv": 4,
-      "cpa": 54690
+      "spend": 679593.0,
+      "clicks": 165,
+      "impressions": 5107,
+      "ctr": 3.23086,
+      "msgs": 17,
+      "leads": 1,
+      "total_conv": 18,
+      "cpa": 37755
     },
     {
       "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
       "brand": "THE CITY",
-      "spend": 176255.0,
-      "clicks": 30,
-      "impressions": 1228,
-      "ctr": 2.442997,
-      "msgs": 3,
+      "spend": 656474.0,
+      "clicks": 140,
+      "impressions": 6486,
+      "ctr": 2.158495,
+      "msgs": 14,
       "leads": 0,
-      "total_conv": 3,
-      "cpa": 58752
+      "total_conv": 14,
+      "cpa": 46891
     },
     {
-      "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
+      "name": "RPB EDU - Phonebooth - Lead - 23.10",
       "brand": "RPB EDU & PUBLIC",
-      "spend": 159856.0,
-      "clicks": 57,
-      "impressions": 1381,
-      "ctr": 4.127444,
-      "msgs": 7,
+      "spend": 597633.0,
+      "clicks": 128,
+      "impressions": 6657,
+      "ctr": 1.922788,
+      "msgs": 4,
+      "leads": 1,
+      "total_conv": 5,
+      "cpa": 119527
+    },
+    {
+      "name": "The Mia - Set up văn phòng - Lead - 26.11",
+      "brand": "THE MIA",
+      "spend": 499541.0,
+      "clicks": 215,
+      "impressions": 3600,
+      "ctr": 5.972222,
+      "msgs": 13,
+      "leads": 1,
+      "total_conv": 14,
+      "cpa": 35682
+    },
+    {
+      "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
+      "brand": "RPB EDU & PUBLIC",
+      "spend": 498753.0,
+      "clicks": 125,
+      "impressions": 4673,
+      "ctr": 2.674941,
+      "msgs": 10,
       "leads": 0,
-      "total_conv": 7,
-      "cpa": 22837
+      "total_conv": 10,
+      "cpa": 49875
     },
     {
       "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
       "brand": "RPB EDU & PUBLIC",
-      "spend": 153262.0,
-      "clicks": 37,
-      "impressions": 1332,
-      "ctr": 2.777778,
-      "msgs": 4,
+      "spend": 431677.0,
+      "clicks": 98,
+      "impressions": 4338,
+      "ctr": 2.259106,
+      "msgs": 12,
       "leads": 1,
-      "total_conv": 5,
-      "cpa": 30652
+      "total_conv": 13,
+      "cpa": 33206
     },
     {
-      "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
-      "brand": "THE CITY",
-      "spend": 141685.0,
-      "clicks": 10,
-      "impressions": 814,
-      "ctr": 1.228501,
-      "msgs": 1,
+      "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
+      "brand": "RPB EDU & PUBLIC",
+      "spend": 428470.0,
+      "clicks": 178,
+      "impressions": 3867,
+      "ctr": 4.603051,
+      "msgs": 14,
       "leads": 0,
-      "total_conv": 1,
-      "cpa": 141685
-    },
-    {
-      "name": "TheCity - PhoneBooth - Lead - 27.08.26",
-      "brand": "THE CITY",
-      "spend": 133103.0,
-      "clicks": 32,
-      "impressions": 1476,
-      "ctr": 2.168022,
-      "msgs": 4,
-      "leads": 0,
-      "total_conv": 4,
-      "cpa": 33276
+      "total_conv": 14,
+      "cpa": 30605
     },
     {
       "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
       "brand": "THE CITY",
-      "spend": 129669.0,
-      "clicks": 58,
-      "impressions": 960,
-      "ctr": 6.041667,
-      "msgs": 1,
+      "spend": 420824.0,
+      "clicks": 170,
+      "impressions": 2911,
+      "ctr": 5.839918,
+      "msgs": 4,
       "leads": 0,
-      "total_conv": 1,
-      "cpa": 129669
+      "total_conv": 4,
+      "cpa": 105206
+    },
+    {
+      "name": "TheCity - PhoneBooth - Lead - 27.08.26",
+      "brand": "THE CITY",
+      "spend": 420719.0,
+      "clicks": 114,
+      "impressions": 4652,
+      "ctr": 2.450559,
+      "msgs": 14,
+      "leads": 2,
+      "total_conv": 16,
+      "cpa": 26295
+    },
+    {
+      "name": "RPB - BLACK FRIDAY - 17.11.26",
+      "brand": "Khác",
+      "spend": 416644.0,
+      "clicks": 51,
+      "impressions": 1719,
+      "ctr": 2.966841,
+      "msgs": 4,
+      "leads": 0,
+      "total_conv": 4,
+      "cpa": 104161
+    },
+    {
+      "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
+      "brand": "THE MIA",
+      "spend": 409107.0,
+      "clicks": 29,
+      "impressions": 1484,
+      "ctr": 1.954178,
+      "msgs": 2,
+      "leads": 0,
+      "total_conv": 2,
+      "cpa": 204554
+    },
+    {
+      "name": "The Mia - Branding - Thurplay - 25.11",
+      "brand": "THE MIA",
+      "spend": 257829.0,
+      "clicks": 9,
+      "impressions": 3895,
+      "ctr": 0.231065,
+      "msgs": 0,
+      "leads": 0,
+      "total_conv": 0,
+      "cpa": 0
+    },
+    {
+      "name": "TheCity - Ghế Robotic - 26.11",
+      "brand": "THE CITY",
+      "spend": 252115.0,
+      "clicks": 160,
+      "impressions": 3411,
+      "ctr": 4.690707,
+      "msgs": 17,
+      "leads": 1,
+      "total_conv": 18,
+      "cpa": 14006
+    },
+    {
+      "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
+      "brand": "THE CITY",
+      "spend": 204988.0,
+      "clicks": 24,
+      "impressions": 1281,
+      "ctr": 1.873536,
+      "msgs": 1,
+      "leads": 1,
+      "total_conv": 2,
+      "cpa": 102494
+    },
+    {
+      "name": "TheCity - Phonebooth - 27.11",
+      "brand": "THE CITY",
+      "spend": 201510.0,
+      "clicks": 18,
+      "impressions": 1486,
+      "ctr": 1.211306,
+      "msgs": 2,
+      "leads": 1,
+      "total_conv": 3,
+      "cpa": 67170
+    },
+    {
+      "name": "The Mia - Set up văn phòng - Tương tác - 26.11",
+      "brand": "THE MIA",
+      "spend": 139806.0,
+      "clicks": 55,
+      "impressions": 18699,
+      "ctr": 0.294133,
+      "msgs": 0,
+      "leads": 0,
+      "total_conv": 0,
+      "cpa": 0
     }
   ]
 }

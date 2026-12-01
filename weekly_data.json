@@ -1,34 +1,34 @@
 {
   "all": {
-    "revenue": 501168230.0,
+    "revenue": 594115759.0,
     "kpi_target": 3250000000.0,
-    "progress": 15.420560923076923,
-    "ads_spend": 110298398.0,
-    "fb_spend": 40141072.0,
-    "gg_spend": 70157326.0,
-    "cir": 22.008258185080887,
-    "roas": 4.543748949100784,
-    "leads": 3018,
-    "fb_leads": 1002,
-    "gg_leads": 2016,
+    "progress": 18.28048489230769,
+    "ads_spend": 133189531.0,
+    "fb_spend": 48290728.0,
+    "gg_spend": 84898803.0,
+    "cir": 22.41811111426856,
+    "roas": 4.460679112985239,
+    "leads": 3610,
+    "fb_leads": 1055,
+    "gg_leads": 2555,
     "sales_detail": {
-      "total_rev": 501168230.0,
-      "so_count": 46,
-      "rows_count": 93,
+      "total_rev": 594115759.0,
+      "so_count": 51,
+      "rows_count": 100,
       "brands": {
-        "THE CITY": 248181450.0,
-        "THE MIA": 145666708.0,
-        "RPB EDU & PUBLIC": 98379955.0,
-        "Phí vận chuyển / Khác": 8940117.0
+        "THE CITY": 314635984.0,
+        "THE MIA": 170324056.0,
+        "RPB EDU & PUBLIC": 99469955.0,
+        "Phí vận chuyển / Khác": 9685764.0
       },
       "regions": {
-        "HCM": 361402910.0,
-        "HN": 139765320.0
+        "HCM": 437551910.0,
+        "HN": 156563849.0
       },
       "reps": {
         "HCMKDKHOA.02": {
-          "rev": 358645502.0,
-          "sos": 36,
+          "rev": 370099502.0,
+          "sos": 39,
           "name": "Lê Minh Khoa",
           "reg": "HCM"
         },
@@ -46,13 +46,13 @@
         },
         "HNIKDMINH.02": {
           "rev": 12669420.0,
-          "sos": 2,
+          "sos": 3,
           "name": "Nguyễn Đức Minh",
           "reg": "HN"
         },
         "HNIKDYEN.01": {
-          "rev": 88833900.0,
-          "sos": 6,
+          "rev": 90423900.0,
+          "sos": 7,
           "name": "Vũ Hoàng Yến",
           "reg": "HN"
         }
@@ -61,124 +61,396 @@
         "HCMKDKHOA.02": {
           "RPB EDU & PUBLIC": 9796055.0,
           "Phí vận chuyển / Khác": 8690117.0,
-          "THE MIA": 136289500.0,
-          "THE CITY": 203869830.0
+          "THE MIA": 137472500.0,
+          "THE CITY": 214140830.0
         },
         "HNIKDYEN.01": {
-          "RPB EDU & PUBLIC": 88583900.0,
-          "Phí vận chuyển / Khác": 250000.0
+          "RPB EDU & PUBLIC": 89673900.0,
+          "Phí vận chuyển / Khác": 750000.0
         },
         "HNIKDMINH.02": {
           "THE MIA": 6619800.0,
           "THE CITY": 6049620.0
         },
-        "HCMKDNGHIA.02": {
-          "THE MIA": 2757408.0
-        },
         "HNIKDDAO.01": {
           "THE CITY": 38262000.0
+        },
+        "HCMKDNGHIA.02": {
+          "THE MIA": 2757408.0
         }
-      }
+      },
+      "new_rev": 514212230.0,
+      "new_brands": {
+        "THE CITY": 258452450.0,
+        "THE MIA": 146849708.0,
+        "RPB EDU & PUBLIC": 99469955.0,
+        "Phí vận chuyển / Khác": 9440117.0
+      },
+      "new_regions": {
+        "HCM": 372856910.0,
+        "HN": 141355320.0
+      },
+      "old_rev": 79903529.0,
+      "old_brands": {
+        "THE CITY": 56183534.0,
+        "THE MIA": 23474348.0,
+        "RPB EDU & PUBLIC": 0.0,
+        "Phí vận chuyển / Khác": 245647.0
+      },
+      "old_regions": {
+        "HCM": 64695000.0,
+        "HN": 15208529.0
+      },
+      "old_rows": [
+        {
+          "kh_id": "OMGCTYHCMTBH.0094",
+          "customer": "CÔNG TY TNHH INTER OFFICE",
+          "phone": "0979264517",
+          "date": "20/11/2026",
+          "qty": 6.0,
+          "price": 1550000,
+          "amount": 9300000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "MKT Tháng 6",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "OMGCTYHCMTBH.0094",
+          "customer": "CÔNG TY TNHH INTER OFFICE",
+          "phone": "0902972301",
+          "date": "20/11/2026",
+          "qty": 12.0,
+          "price": 1968000,
+          "amount": 23616000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "OMGCTYHCMQ05.0015",
+          "customer": "CÔNG TY TNHH VLAST VIỆT NAM",
+          "phone": "0937287217",
+          "date": "06/11/2026",
+          "qty": 5.0,
+          "price": 2805000,
+          "amount": 14025000,
+          "emp_id": "HCMKDTHAO.05",
+          "emp_name": "Nguyễn Trương Phương Thảo",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "MKT Tháng 7",
+          "week": "w1",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYHCMQ03.0094",
+          "customer": "CÔNG TY TNHH THƯƠNG MẠI XÂY DỰNG IDO",
+          "phone": "0911632086",
+          "date": "13/11/2026",
+          "qty": 1.0,
+          "price": 1386000,
+          "amount": 1386000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "MKT Tháng 7",
+          "week": "w2",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYHCMQ03.0094",
+          "customer": "CÔNG TY TNHH THƯƠNG MẠI XÂY DỰNG IDO",
+          "phone": "0911632086",
+          "date": "13/11/2026",
+          "qty": 2.0,
+          "price": 1271000,
+          "amount": 2542000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w2",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYHCMQ03.0094",
+          "customer": "CÔNG TY TNHH THƯƠNG MẠI XÂY DỰNG IDO",
+          "phone": "0828672153",
+          "date": "16/11/2026",
+          "qty": 4.0,
+          "price": 1386000,
+          "amount": 5544000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYHNIBDH.0001",
+          "customer": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VIỆT",
+          "phone": "098 963 3684",
+          "date": "09/11/2026",
+          "qty": 12.0,
+          "price": 1023529,
+          "amount": 12282348,
+          "emp_id": "HNIKDKHOA.01",
+          "emp_name": "Vũ Bách Khoa",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w2",
+          "region": "HN"
+        },
+        {
+          "kh_id": "DANCTYHNIBDH.0001",
+          "customer": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VIỆT",
+          "phone": "098 963 3684",
+          "date": "09/11/2026",
+          "qty": 0.0,
+          "price": 245647,
+          "amount": 245647,
+          "emp_id": "HNIKDKHOA.01",
+          "emp_name": "Vũ Bách Khoa",
+          "brand": "Phí vận chuyển / Khác",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w2",
+          "region": "HN"
+        },
+        {
+          "kh_id": "DANCTYHNIBDH.0001",
+          "customer": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VIỆT",
+          "phone": "0949897779",
+          "date": "18/11/2026",
+          "qty": 1.0,
+          "price": 1720000,
+          "amount": 1720000,
+          "emp_id": "HNIKDKHOA.01",
+          "emp_name": "Vũ Bách Khoa",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "MKT Tháng 8",
+          "week": "w3",
+          "region": "HN"
+        },
+        {
+          "kh_id": "DANCTYBDGTAN.0257",
+          "customer": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG VÀ MÁY MÓC THIẾT BỊ",
+          "phone": "0919798492",
+          "date": "17/11/2026",
+          "qty": 1.0,
+          "price": 2750000,
+          "amount": 2750000,
+          "emp_id": "HCMKDTHY.02",
+          "emp_name": "Nguyễn Thị Thanh Thy",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYBDGTAN.0257",
+          "customer": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG VÀ MÁY MÓC THIẾT BỊ",
+          "phone": "0919798492",
+          "date": "17/11/2026",
+          "qty": 1.0,
+          "price": 1892000,
+          "amount": 1892000,
+          "emp_id": "HCMKDTHY.02",
+          "emp_name": "Nguyễn Thị Thanh Thy",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYBDGTAN.0257",
+          "customer": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG VÀ MÁY MÓC THIẾT BỊ",
+          "phone": "0919798492",
+          "date": "17/11/2026",
+          "qty": 1.0,
+          "price": 1750000,
+          "amount": 1750000,
+          "emp_id": "HCMKDTHY.02",
+          "emp_name": "Nguyễn Thị Thanh Thy",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYBDGTAN.0257",
+          "customer": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG VÀ MÁY MÓC THIẾT BỊ",
+          "phone": "0919798492",
+          "date": "17/11/2026",
+          "qty": 1.0,
+          "price": 1890000,
+          "amount": 1890000,
+          "emp_id": "HCMKDTHY.02",
+          "emp_name": "Nguyễn Thị Thanh Thy",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "NCCVNHCM.2091",
+          "customer": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN QUỐC DÂN",
+          "phone": "0982.837.481",
+          "date": "02/11/2026",
+          "qty": 1.0,
+          "price": 960534,
+          "amount": 960534,
+          "emp_id": "HNIKDMINH.02",
+          "emp_name": "Nguyễn Đức Minh",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w1",
+          "region": "HN"
+        }
+      ]
     },
     "fb_detail": {
-      "spend": 40141072.0,
-      "conv": 1002,
+      "spend": 48290728.0,
+      "conv": 1055,
       "brands": {
-        "THE CITY": 7816589.0,
-        "THE MIA": 12185429.0,
-        "RPB EDU & PUBLIC": 20041785.0,
-        "Khác": 97269.0
+        "THE CITY": 14735716.0,
+        "THE MIA": 14336112.0,
+        "RPB EDU & PUBLIC": 18343661.0,
+        "Khác": 875239.0
       },
       "conv_brand": {
-        "THE CITY": 160,
-        "THE MIA": 165,
-        "RPB EDU & PUBLIC": 675,
-        "Khác": 2
+        "THE CITY": 381,
+        "THE MIA": 189,
+        "RPB EDU & PUBLIC": 472,
+        "Khác": 13
       },
       "campaigns": [
         {
           "name": "The Mia 2026-Lead-BV-Giải pháp tổng thể-Toàn quốc - 9.9.26",
           "brand": "THE MIA",
-          "spend": 5025317.0,
-          "clicks": 835,
-          "impressions": 35746,
-          "ctr": 2.335926,
-          "msgs": 73,
+          "spend": 5891305.0,
+          "clicks": 1025,
+          "impressions": 42549,
+          "ctr": 2.408987,
+          "msgs": 79,
           "leads": 5,
-          "total_conv": 78,
-          "cpa": 64427
+          "total_conv": 84,
+          "cpa": 70135
         },
         {
           "name": "RPB EDU- Phonebooth - Lead - Video - 9.9.26",
           "brand": "RPB EDU & PUBLIC",
-          "spend": 3989688.0,
-          "clicks": 882,
-          "impressions": 35617,
-          "ctr": 2.476346,
-          "msgs": 104,
-          "leads": 5,
-          "total_conv": 109,
-          "cpa": 36603
-        },
-        {
-          "name": "RPB EDU - Phonebooth - Lead - 23.10",
-          "brand": "RPB EDU & PUBLIC",
-          "spend": 3671657.0,
-          "clicks": 892,
-          "impressions": 36195,
-          "ctr": 2.464429,
-          "msgs": 41,
-          "leads": 5,
-          "total_conv": 46,
-          "cpa": 79819
+          "spend": 5082418.0,
+          "clicks": 1152,
+          "impressions": 46099,
+          "ctr": 2.49897,
+          "msgs": 127,
+          "leads": 6,
+          "total_conv": 133,
+          "cpa": 38214
         },
         {
           "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
           "brand": "THE MIA",
-          "spend": 3204767.0,
-          "clicks": 595,
-          "impressions": 12755,
-          "ctr": 4.664837,
+          "spend": 4006588.0,
+          "clicks": 749,
+          "impressions": 16442,
+          "ctr": 4.555407,
           "msgs": 44,
+          "leads": 6,
+          "total_conv": 50,
+          "cpa": 80132
+        },
+        {
+          "name": "RPB EDU - Phonebooth - Lead - 23.10",
+          "brand": "RPB EDU & PUBLIC",
+          "spend": 3852742.0,
+          "clicks": 932,
+          "impressions": 38261,
+          "ctr": 2.435901,
+          "msgs": 36,
           "leads": 5,
-          "total_conv": 49,
-          "cpa": 65403
+          "total_conv": 41,
+          "cpa": 93969
         },
         {
           "name": "TheCity - Combo ghế - Lead - 21.10.26",
           "brand": "THE CITY",
-          "spend": 2466552.0,
-          "clicks": 507,
-          "impressions": 17883,
-          "ctr": 2.835095,
-          "msgs": 60,
-          "leads": 1,
-          "total_conv": 61,
-          "cpa": 40435
-        },
-        {
-          "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
-          "brand": "THE MIA",
-          "spend": 2461034.0,
-          "clicks": 291,
-          "impressions": 11944,
-          "ctr": 2.43637,
-          "msgs": 28,
-          "leads": 1,
-          "total_conv": 29,
-          "cpa": 84863
+          "spend": 3030657.0,
+          "clicks": 645,
+          "impressions": 23601,
+          "ctr": 2.732935,
+          "msgs": 72,
+          "leads": 3,
+          "total_conv": 75,
+          "cpa": 40409
         },
         {
           "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
           "brand": "RPB EDU & PUBLIC",
-          "spend": 2411088.0,
-          "clicks": 454,
-          "impressions": 19304,
-          "ctr": 2.351844,
-          "msgs": 39,
+          "spend": 2657935.0,
+          "clicks": 516,
+          "impressions": 21469,
+          "ctr": 2.403465,
+          "msgs": 37,
           "leads": 2,
-          "total_conv": 41,
-          "cpa": 58807
+          "total_conv": 39,
+          "cpa": 68152
+        },
+        {
+          "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
+          "brand": "THE MIA",
+          "spend": 2591930.0,
+          "clicks": 297,
+          "impressions": 12427,
+          "ctr": 2.389957,
+          "msgs": 23,
+          "leads": 1,
+          "total_conv": 24,
+          "cpa": 107997
+        },
+        {
+          "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
+          "brand": "THE CITY",
+          "spend": 2127558.0,
+          "clicks": 754,
+          "impressions": 17307,
+          "ctr": 4.356619,
+          "msgs": 68,
+          "leads": 8,
+          "total_conv": 76,
+          "cpa": 27994
+        },
+        {
+          "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
+          "brand": "RPB EDU & PUBLIC",
+          "spend": 2069506.0,
+          "clicks": 604,
+          "impressions": 17922,
+          "ctr": 3.37016,
+          "msgs": 76,
+          "leads": 3,
+          "total_conv": 79,
+          "cpa": 26196
         },
         {
           "name": "RPB EDU - Phone.Cora.Vinuni - Lead - 15.10.26",
@@ -187,94 +459,94 @@
           "clicks": 516,
           "impressions": 13843,
           "ctr": 3.727516,
-          "msgs": 83,
+          "msgs": 66,
           "leads": 10,
-          "total_conv": 93,
-          "cpa": 17948
-        },
-        {
-          "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
-          "brand": "THE CITY",
-          "spend": 1647339.0,
-          "clicks": 644,
-          "impressions": 12049,
-          "ctr": 5.344842,
-          "msgs": 71,
-          "leads": 8,
-          "total_conv": 79,
-          "cpa": 20852
-        },
-        {
-          "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
-          "brand": "RPB EDU & PUBLIC",
-          "spend": 1624259.0,
-          "clicks": 488,
-          "impressions": 14503,
-          "ctr": 3.364821,
-          "msgs": 72,
-          "leads": 2,
-          "total_conv": 74,
-          "cpa": 21949
-        },
-        {
-          "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
-          "brand": "RPB EDU & PUBLIC",
-          "spend": 1233685.0,
-          "clicks": 517,
-          "impressions": 10480,
-          "ctr": 4.933206,
-          "msgs": 59,
-          "leads": 4,
-          "total_conv": 63,
-          "cpa": 19582
-        },
-        {
-          "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
-          "brand": "RPB EDU & PUBLIC",
-          "spend": 1231136.0,
-          "clicks": 274,
-          "impressions": 11066,
-          "ctr": 2.476053,
-          "msgs": 31,
-          "leads": 3,
-          "total_conv": 34,
-          "cpa": 36210
+          "total_conv": 76,
+          "cpa": 21963
         },
         {
           "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
           "brand": "THE CITY",
-          "spend": 1227753.0,
-          "clicks": 503,
-          "impressions": 9242,
-          "ctr": 5.442545,
+          "spend": 1518908.0,
+          "clicks": 615,
+          "impressions": 11193,
+          "ctr": 5.494505,
           "msgs": 24,
           "leads": 4,
           "total_conv": 28,
-          "cpa": 43848
+          "cpa": 54247
         },
         {
-          "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
-          "brand": "THE CITY",
-          "spend": 1223068.0,
-          "clicks": 170,
-          "impressions": 8409,
-          "ctr": 2.021643,
-          "msgs": 17,
-          "leads": 1,
-          "total_conv": 18,
-          "cpa": 67948
+          "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
+          "brand": "RPB EDU & PUBLIC",
+          "spend": 1509551.0,
+          "clicks": 335,
+          "impressions": 14072,
+          "ctr": 2.380614,
+          "msgs": 38,
+          "leads": 3,
+          "total_conv": 41,
+          "cpa": 36818
         },
         {
           "name": "TheCity - PhoneBooth - Lead - 27.08.26",
           "brand": "THE CITY",
-          "spend": 1217463.0,
-          "clicks": 252,
-          "impressions": 12970,
-          "ctr": 1.942945,
+          "spend": 1505170.0,
+          "clicks": 334,
+          "impressions": 16149,
+          "ctr": 2.06824,
+          "msgs": 24,
+          "leads": 4,
+          "total_conv": 28,
+          "cpa": 53756
+        },
+        {
+          "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
+          "brand": "RPB EDU & PUBLIC",
+          "spend": 1502299.0,
+          "clicks": 638,
+          "impressions": 12966,
+          "ctr": 4.920561,
+          "msgs": 59,
+          "leads": 4,
+          "total_conv": 63,
+          "cpa": 23846
+        },
+        {
+          "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
+          "brand": "THE CITY",
+          "spend": 1286371.0,
+          "clicks": 184,
+          "impressions": 8876,
+          "ctr": 2.073006,
           "msgs": 14,
           "leads": 2,
           "total_conv": 16,
-          "cpa": 76091
+          "cpa": 80398
+        },
+        {
+          "name": "TheCity - Giải pháp - 18.11",
+          "brand": "THE CITY",
+          "spend": 1223447.0,
+          "clicks": 150,
+          "impressions": 11991,
+          "ctr": 1.250938,
+          "msgs": 11,
+          "leads": 0,
+          "total_conv": 11,
+          "cpa": 111222
+        },
+        {
+          "name": "RPB - BLACK FRIDAY - 17.11.26",
+          "brand": "Khác",
+          "spend": 875239.0,
+          "clicks": 120,
+          "impressions": 3728,
+          "ctr": 3.218884,
+          "msgs": 12,
+          "leads": 1,
+          "total_conv": 13,
+          "cpa": 67326
         },
         {
           "name": "RPB EDU -  Page City Athome - GHẾ NÂNG HẠ MOTO II - Lead - 2.10.26",
@@ -283,10 +555,10 @@
           "clicks": 385,
           "impressions": 6576,
           "ctr": 5.854623,
-          "msgs": 47,
+          "msgs": 42,
           "leads": 2,
-          "total_conv": 49,
-          "cpa": 17419
+          "total_conv": 44,
+          "cpa": 19399
         },
         {
           "name": "The Mia - Ghế lãnh đạo - 2.11",
@@ -301,40 +573,28 @@
           "cpa": 49367
         },
         {
-          "name": "RPB - BLACK FRIDAY - 17.11.26",
-          "brand": "Khác",
-          "spend": 677355.0,
-          "clicks": 92,
-          "impressions": 2836,
-          "ctr": 3.244006,
-          "msgs": 12,
-          "leads": 1,
-          "total_conv": 13,
-          "cpa": 52104
-        },
-        {
-          "name": "TheCity - Giải pháp - 18.11",
-          "brand": "THE CITY",
-          "spend": 672803.0,
-          "clicks": 89,
-          "impressions": 5415,
-          "ctr": 1.643583,
-          "msgs": 9,
-          "leads": 0,
-          "total_conv": 9,
-          "cpa": 74756
-        },
-        {
           "name": "RPB EDU -  Page City Athome - Ghế Rooky - Lead - 15.9.26",
           "brand": "THE CITY",
           "spend": 607003.0,
           "clicks": 135,
           "impressions": 4296,
           "ctr": 3.142458,
-          "msgs": 27,
+          "msgs": 25,
           "leads": 1,
-          "total_conv": 28,
-          "cpa": 21679
+          "total_conv": 26,
+          "cpa": 23346
+        },
+        {
+          "name": "The Mia - Set up văn phòng - Lead - 26.11",
+          "brand": "THE MIA",
+          "spend": 499541.0,
+          "clicks": 215,
+          "impressions": 3600,
+          "ctr": 5.972222,
+          "msgs": 13,
+          "leads": 1,
+          "total_conv": 14,
+          "cpa": 35682
         },
         {
           "name": "RPB EDU - The City Athome - Rooky - 3.11",
@@ -343,10 +603,10 @@
           "clicks": 77,
           "impressions": 3230,
           "ctr": 2.383901,
-          "msgs": 7,
+          "msgs": 6,
           "leads": 1,
-          "total_conv": 8,
-          "cpa": 57866
+          "total_conv": 7,
+          "cpa": 66133
         },
         {
           "name": "TheCity - Airblade - Lead - 27.08.26",
@@ -355,10 +615,10 @@
           "clicks": 114,
           "impressions": 4510,
           "ctr": 2.527716,
-          "msgs": 13,
+          "msgs": 11,
           "leads": 1,
-          "total_conv": 14,
-          "cpa": 30706
+          "total_conv": 12,
+          "cpa": 35824
         },
         {
           "name": "TheCity - WESLEY - Lead - 11.9.26",
@@ -367,10 +627,10 @@
           "clicks": 153,
           "impressions": 2532,
           "ctr": 6.042654,
-          "msgs": 22,
+          "msgs": 16,
           "leads": 0,
-          "total_conv": 22,
-          "cpa": 19235
+          "total_conv": 16,
+          "cpa": 26449
         },
         {
           "name": "TheCity - Sigis - Lead - 27.08.26",
@@ -379,10 +639,10 @@
           "clicks": 99,
           "impressions": 2960,
           "ctr": 3.344595,
-          "msgs": 15,
+          "msgs": 13,
           "leads": 0,
-          "total_conv": 15,
-          "cpa": 27691
+          "total_conv": 13,
+          "cpa": 31951
         },
         {
           "name": "RPB EDU - The City athome - Ghế Rooky Voucher - 22.10",
@@ -391,10 +651,46 @@
           "clicks": 62,
           "impressions": 2140,
           "ctr": 2.897196,
-          "msgs": 9,
+          "msgs": 7,
           "leads": 0,
-          "total_conv": 9,
-          "cpa": 35893
+          "total_conv": 7,
+          "cpa": 46149
+        },
+        {
+          "name": "The Mia - Branding - Thurplay - 25.11",
+          "brand": "THE MIA",
+          "spend": 257829.0,
+          "clicks": 9,
+          "impressions": 3895,
+          "ctr": 0.231065,
+          "msgs": 0,
+          "leads": 0,
+          "total_conv": 0,
+          "cpa": 0
+        },
+        {
+          "name": "TheCity - Ghế Robotic - 26.11",
+          "brand": "THE CITY",
+          "spend": 252115.0,
+          "clicks": 160,
+          "impressions": 3411,
+          "ctr": 4.690707,
+          "msgs": 17,
+          "leads": 1,
+          "total_conv": 18,
+          "cpa": 14006
+        },
+        {
+          "name": "TheCity - Phonebooth - 27.11",
+          "brand": "THE CITY",
+          "spend": 201510.0,
+          "clicks": 18,
+          "impressions": 1486,
+          "ctr": 1.211306,
+          "msgs": 2,
+          "leads": 1,
+          "total_conv": 3,
+          "cpa": 67170
         },
         {
           "name": "The Mia - Ghế Boss I - Lead - 31.10",
@@ -409,115 +705,165 @@
           "cpa": 159247
         },
         {
+          "name": "The Mia - Set up văn phòng - Tương tác - 26.11",
+          "brand": "THE MIA",
+          "spend": 139806.0,
+          "clicks": 55,
+          "impressions": 18699,
+          "ctr": 0.294133,
+          "msgs": 0,
+          "leads": 0,
+          "total_conv": 0,
+          "cpa": 0
+        },
+        {
           "name": "TheCity - Giải pháp - Lead - 13.11",
           "brand": "THE CITY",
           "spend": 75036.0,
           "clicks": 15,
           "impressions": 454,
           "ctr": 3.303965,
-          "msgs": 2,
+          "msgs": 1,
           "leads": 0,
-          "total_conv": 2,
-          "cpa": 37518
+          "total_conv": 1,
+          "cpa": 75036
         }
       ]
     },
     "gg_detail": {
-      "spend": 70157326.0,
-      "conv": 2016,
+      "spend": 84898803.0,
+      "conv": 2555,
       "brands": {
-        "THE CITY": 50744626.0,
-        "THE MIA": 19412700.0,
+        "THE CITY": 58746557.0,
+        "THE MIA": 26152246.0,
         "RPB EDU & PUBLIC": 0.0
       },
+      "conv_brand": {
+        "THE CITY": 2449,
+        "THE MIA": 106,
+        "RPB EDU & PUBLIC": 0
+      },
       "campaigns": [
+        {
+          "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 13314584,
+          "clicks": 843,
+          "conversions": 41.5,
+          "cpa": 320833,
+          "ctr": 5.9
+        },
         {
           "name": "The City-Ghế VP-Search-Miền Nam-10122025",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 12165839,
-          "clicks": 752,
-          "conversions": 12.9,
-          "cpa": 943088,
-          "ctr": 1.43
-        },
-        {
-          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 9835920,
-          "clicks": 182,
-          "conversions": 14.0,
-          "cpa": 702566,
-          "ctr": 19.33
+          "spend": 12601433,
+          "clicks": 1301,
+          "conversions": 13.21,
+          "cpa": 953931,
+          "ctr": 1.26
         },
         {
           "name": "The CiTy_Remarketing_90D_9/2026",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Hiển thị",
-          "spend": 9603450,
-          "clicks": 23950,
-          "conversions": 742.0,
-          "cpa": 12943,
-          "ctr": 15.34
+          "spend": 9508727,
+          "clicks": 25125,
+          "conversions": 846.87,
+          "cpa": 11228,
+          "ctr": 15.97
+        },
+        {
+          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 9310815,
+          "clicks": 166,
+          "conversions": 8.0,
+          "cpa": 1163852,
+          "ctr": 14.76
         },
         {
           "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 7952985,
-          "clicks": 218,
-          "conversions": 12.0,
-          "cpa": 662749,
-          "ctr": 8.21
+          "spend": 7802339,
+          "clicks": 315,
+          "conversions": 5.5,
+          "cpa": 1418607,
+          "ctr": 5.99
+        },
+        {
+          "name": "TheCity-hiển thị miền nam-26/08/26",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Performance Max",
+          "spend": 7600695,
+          "clicks": 37830,
+          "conversions": 572.45,
+          "cpa": 13277,
+          "ctr": 10.34
         },
         {
           "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Performance Max",
-          "spend": 5259114,
-          "clicks": 28120,
-          "conversions": 735.0,
-          "cpa": 7155,
-          "ctr": 12.59
+          "spend": 5742880,
+          "clicks": 35292,
+          "conversions": 902.36,
+          "cpa": 6364,
+          "ctr": 13.84
         },
         {
-          "name": "The City-Search-Brand City-Miền Nam-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
+          "name": "Search - Brand Mia - Miền Nam-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
           "type": "Tìm kiếm",
-          "spend": 2569345,
-          "clicks": 462,
-          "conversions": 14.5,
-          "cpa": 177196,
-          "ctr": 7.5
+          "spend": 5167986,
+          "clicks": 433,
+          "conversions": 15.5,
+          "cpa": 333418,
+          "ctr": 10.24
+        },
+        {
+          "name": "The Mia - Video YTB - 19.11",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tạo nhu cầu (Demand Gen)",
+          "spend": 4796153,
+          "clicks": 5674,
+          "conversions": 0.0,
+          "cpa": 0,
+          "ctr": 4.49
         },
         {
           "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 2467137,
-          "clicks": 1140,
-          "conversions": 81.0,
-          "cpa": 30458,
-          "ctr": 11.3
+          "spend": 3282795,
+          "clicks": 1823,
+          "conversions": 78.79,
+          "cpa": 41665,
+          "ctr": 10.53
         },
         {
-          "name": "The City - Search-Brand City-Miền Bắc-10122025",
+          "name": "The City-Search-Brand City-Miền Nam-10122025",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 890533,
-          "clicks": 211,
-          "conversions": 4.0,
-          "cpa": 222633,
-          "ctr": 9.48
+          "spend": 2391452,
+          "clicks": 649,
+          "conversions": 19.0,
+          "cpa": 125866,
+          "ctr": 8.38
         },
         {
           "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
@@ -526,93 +872,71 @@
           "type": "Tìm kiếm",
           "spend": 1322564,
           "clicks": 32,
-          "conversions": 44.0,
-          "cpa": 30058,
-          "ctr": 3.0
+          "conversions": 29.0,
+          "cpa": 45606,
+          "ctr": 2.96
         },
         {
           "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
           "brand": "The Mia",
           "account": "The Mia (958-066-7486)",
           "type": "Tìm kiếm",
-          "spend": 1050501,
-          "clicks": 26,
-          "conversions": 31.0,
-          "cpa": 33887,
-          "ctr": 2.86
+          "spend": 1069971,
+          "clicks": 29,
+          "conversions": 19.0,
+          "cpa": 56314,
+          "ctr": 3.05
         },
         {
-          "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
+          "name": "The City - Search-Brand City-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 9472607,
-          "clicks": 589,
-          "conversions": 91.5,
-          "cpa": 103526,
-          "ctr": 5.89
+          "spend": 505421,
+          "clicks": 222,
+          "conversions": 3.0,
+          "cpa": 168474,
+          "ctr": 8.75
         },
         {
           "name": "Search - Brand Mia - Miền Bắc-10122025",
           "brand": "The Mia",
           "account": "The Mia (958-066-7486)",
           "type": "Tìm kiếm",
-          "spend": 422054,
-          "clicks": 92,
-          "conversions": 8.0,
-          "cpa": 52757,
-          "ctr": 19.41
-        },
-        {
-          "name": "Search - Brand Mia - Miền Nam-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 4048855,
-          "clicks": 351,
-          "conversions": 10.5,
-          "cpa": 385605,
-          "ctr": 10.68
-        },
-        {
-          "name": "The Mia - Video YTB - 19.11",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tạo nhu cầu",
-          "spend": 2136944,
-          "clicks": 3102,
-          "conversions": 0.0,
-          "cpa": 0,
-          "ctr": 3.97
+          "spend": 480988,
+          "clicks": 124,
+          "conversions": 1.0,
+          "cpa": 480988,
+          "ctr": 21.53
         }
       ]
     }
   },
   "w1": {
-    "revenue": 123625980.0,
-    "kpi_target": 758333333.3333333,
-    "progress": 16.302327032967035,
-    "ads_spend": 39496165.0,
-    "fb_spend": 13181560.0,
-    "gg_spend": 26314605.0,
-    "cir": 31.948110745006836,
-    "roas": 3.13007554024549,
-    "leads": 1104,
-    "fb_leads": 310,
-    "gg_leads": 794,
+    "revenue": 138611514.0,
+    "kpi_target": 866666666.6666666,
+    "progress": 15.993636230769232,
+    "ads_spend": 34649822.0,
+    "fb_spend": 15137880.0,
+    "gg_spend": 19511942.0,
+    "cir": 24.997794916228965,
+    "roas": 4.000352844525435,
+    "leads": 1051,
+    "fb_leads": 355,
+    "gg_leads": 696,
     "sales_detail": {
-      "total_rev": 123625980.0,
+      "total_rev": 138611514.0,
       "so_count": 11,
       "rows_count": 25,
       "brands": {
-        "THE CITY": 28443200.0,
+        "THE CITY": 43428734.0,
         "THE MIA": 10548000.0,
         "RPB EDU & PUBLIC": 82820000.0,
         "Phí vận chuyển / Khác": 1814780.0
       },
       "regions": {
-        "HCM": 41845980.0,
-        "HN": 81780000.0
+        "HCM": 55870980.0,
+        "HN": 82740534.0
       },
       "reps": {
         "HCMKDKHOA.02": {
@@ -654,24 +978,80 @@
           "THE CITY": 28443200.0
         },
         "HNIKDYEN.01": {
-          "Phí vận chuyển / Khác": 250000.0,
-          "RPB EDU & PUBLIC": 81530000.0
+          "RPB EDU & PUBLIC": 81530000.0,
+          "Phí vận chuyển / Khác": 250000.0
         }
-      }
+      },
+      "new_rev": 123625980.0,
+      "new_brands": {
+        "THE CITY": 28443200.0,
+        "THE MIA": 10548000.0,
+        "RPB EDU & PUBLIC": 82820000.0,
+        "Phí vận chuyển / Khác": 1814780.0
+      },
+      "new_regions": {
+        "HCM": 41845980.0,
+        "HN": 81780000.0
+      },
+      "old_rev": 14985534.0,
+      "old_brands": {
+        "THE CITY": 14985534.0,
+        "THE MIA": 0.0,
+        "RPB EDU & PUBLIC": 0.0,
+        "Phí vận chuyển / Khác": 0.0
+      },
+      "old_regions": {
+        "HCM": 14025000.0,
+        "HN": 960534.0
+      },
+      "old_rows": [
+        {
+          "kh_id": "OMGCTYHCMQ05.0015",
+          "customer": "CÔNG TY TNHH VLAST VIỆT NAM",
+          "phone": "0937287217",
+          "date": "06/11/2026",
+          "qty": 5.0,
+          "price": 2805000,
+          "amount": 14025000,
+          "emp_id": "HCMKDTHAO.05",
+          "emp_name": "Nguyễn Trương Phương Thảo",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "MKT Tháng 7",
+          "week": "w1",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "NCCVNHCM.2091",
+          "customer": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN QUỐC DÂN",
+          "phone": "0982.837.481",
+          "date": "02/11/2026",
+          "qty": 1.0,
+          "price": 960534,
+          "amount": 960534,
+          "emp_id": "HNIKDMINH.02",
+          "emp_name": "Nguyễn Đức Minh",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w1",
+          "region": "HN"
+        }
+      ]
     },
     "fb_detail": {
-      "spend": 13181560.0,
-      "conv": 310,
+      "spend": 15137880.0,
+      "conv": 355,
       "brands": {
-        "THE CITY": 2714778.0,
-        "THE MIA": 3986789.0,
-        "RPB EDU & PUBLIC": 6479993.0,
+        "THE CITY": 4626791.0,
+        "THE MIA": 4576789.0,
+        "RPB EDU & PUBLIC": 5934300.0,
         "Khác": 0.0
       },
       "conv_brand": {
-        "THE CITY": 57,
-        "THE MIA": 45,
-        "RPB EDU & PUBLIC": 208,
+        "THE CITY": 125,
+        "THE MIA": 52,
+        "RPB EDU & PUBLIC": 178,
         "Khác": 0
       },
       "campaigns": [
@@ -682,10 +1062,10 @@
           "clicks": 305,
           "impressions": 14531,
           "ctr": 2.098961,
-          "msgs": 12,
+          "msgs": 10,
           "leads": 3,
-          "total_conv": 15,
-          "cpa": 135448
+          "total_conv": 13,
+          "cpa": 156286
         },
         {
           "name": "RPB EDU - Phone.Cora.Vinuni - Lead - 15.10.26",
@@ -694,10 +1074,10 @@
           "clicks": 501,
           "impressions": 13261,
           "ctr": 3.777996,
-          "msgs": 82,
+          "msgs": 65,
           "leads": 10,
-          "total_conv": 92,
-          "cpa": 16894
+          "total_conv": 75,
+          "cpa": 20723
         },
         {
           "name": "RPB EDU - Phonebooth - Lead - 23.10",
@@ -718,10 +1098,10 @@
           "clicks": 219,
           "impressions": 9259,
           "ctr": 2.365266,
-          "msgs": 29,
+          "msgs": 24,
           "leads": 3,
-          "total_conv": 32,
-          "cpa": 37028
+          "total_conv": 27,
+          "cpa": 43885
         },
         {
           "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
@@ -742,10 +1122,10 @@
           "clicks": 142,
           "impressions": 6191,
           "ctr": 2.293652,
-          "msgs": 13,
+          "msgs": 9,
           "leads": 1,
-          "total_conv": 14,
-          "cpa": 57599
+          "total_conv": 10,
+          "cpa": 80638
         },
         {
           "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
@@ -754,10 +1134,10 @@
           "clicks": 129,
           "impressions": 5505,
           "ctr": 2.343324,
-          "msgs": 17,
+          "msgs": 14,
           "leads": 1,
-          "total_conv": 18,
-          "cpa": 43575
+          "total_conv": 15,
+          "cpa": 52290
         },
         {
           "name": "TheCity - Combo ghế - Lead - 21.10.26",
@@ -766,10 +1146,10 @@
           "clicks": 155,
           "impressions": 5556,
           "ctr": 2.789777,
-          "msgs": 19,
+          "msgs": 14,
           "leads": 0,
-          "total_conv": 19,
-          "cpa": 40606
+          "total_conv": 14,
+          "cpa": 55108
         },
         {
           "name": "The Mia - Ghế lãnh đạo - 2.11",
@@ -790,10 +1170,10 @@
           "clicks": 75,
           "impressions": 3111,
           "ctr": 2.4108,
-          "msgs": 7,
+          "msgs": 6,
           "leads": 1,
-          "total_conv": 8,
-          "cpa": 54255
+          "total_conv": 7,
+          "cpa": 62006
         },
         {
           "name": "RPB EDU -  Page City Athome - GHẾ NÂNG HẠ MOTO II - Lead - 2.10.26",
@@ -802,10 +1182,10 @@
           "clicks": 200,
           "impressions": 3326,
           "ctr": 6.013229,
-          "msgs": 27,
+          "msgs": 24,
           "leads": 2,
-          "total_conv": 29,
-          "cpa": 13926
+          "total_conv": 26,
+          "cpa": 15533
         },
         {
           "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
@@ -826,10 +1206,10 @@
           "clicks": 160,
           "impressions": 3042,
           "ctr": 5.259698,
-          "msgs": 23,
+          "msgs": 22,
           "leads": 2,
-          "total_conv": 25,
-          "cpa": 15927
+          "total_conv": 24,
+          "cpa": 16591
         },
         {
           "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
@@ -838,10 +1218,10 @@
           "clicks": 84,
           "impressions": 3556,
           "ctr": 2.362205,
-          "msgs": 4,
+          "msgs": 3,
           "leads": 0,
-          "total_conv": 4,
-          "cpa": 99235
+          "total_conv": 3,
+          "cpa": 132313
         },
         {
           "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
@@ -850,10 +1230,10 @@
           "clicks": 196,
           "impressions": 3639,
           "ctr": 5.386095,
-          "msgs": 7,
+          "msgs": 6,
           "leads": 2,
-          "total_conv": 9,
-          "cpa": 43997
+          "total_conv": 8,
+          "cpa": 49496
         },
         {
           "name": "TheCity - Airblade - Lead - 27.08.26",
@@ -862,10 +1242,10 @@
           "clicks": 107,
           "impressions": 4219,
           "ctr": 2.536146,
-          "msgs": 11,
+          "msgs": 10,
           "leads": 0,
-          "total_conv": 11,
-          "cpa": 35419
+          "total_conv": 10,
+          "cpa": 38961
         },
         {
           "name": "TheCity - Sigis - Lead - 27.08.26",
@@ -874,10 +1254,10 @@
           "clicks": 97,
           "impressions": 2825,
           "ctr": 3.433628,
-          "msgs": 15,
+          "msgs": 13,
           "leads": 0,
-          "total_conv": 15,
-          "cpa": 25871
+          "total_conv": 13,
+          "cpa": 29851
         },
         {
           "name": "TheCity - WESLEY - Lead - 11.9.26",
@@ -886,10 +1266,10 @@
           "clicks": 141,
           "impressions": 2338,
           "ctr": 6.030796,
-          "msgs": 21,
+          "msgs": 15,
           "leads": 0,
-          "total_conv": 21,
-          "cpa": 18465
+          "total_conv": 15,
+          "cpa": 25850
         },
         {
           "name": "TheCity - PhoneBooth - Lead - 27.08.26",
@@ -910,10 +1290,10 @@
           "clicks": 128,
           "impressions": 3700,
           "ctr": 3.459459,
-          "msgs": 16,
+          "msgs": 14,
           "leads": 1,
-          "total_conv": 17,
-          "cpa": 22636
+          "total_conv": 15,
+          "cpa": 25654
         },
         {
           "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
@@ -922,10 +1302,10 @@
           "clicks": 246,
           "impressions": 2985,
           "ctr": 8.241206,
-          "msgs": 20,
+          "msgs": 18,
           "leads": 2,
-          "total_conv": 22,
-          "cpa": 15958
+          "total_conv": 20,
+          "cpa": 17554
         },
         {
           "name": "RPB EDU - The City athome - Ghế Rooky Voucher - 22.10",
@@ -934,10 +1314,10 @@
           "clicks": 62,
           "impressions": 2140,
           "ctr": 2.897196,
-          "msgs": 9,
+          "msgs": 7,
           "leads": 0,
-          "total_conv": 9,
-          "cpa": 35893
+          "total_conv": 7,
+          "cpa": 46149
         },
         {
           "name": "The Mia - Ghế Boss I - Lead - 31.10",
@@ -954,12 +1334,17 @@
       ]
     },
     "gg_detail": {
-      "spend": 26314605.0,
-      "conv": 794,
+      "spend": 19511942.0,
+      "conv": 696,
       "brands": {
-        "THE CITY": 21182102.0,
-        "THE MIA": 5132503.0,
+        "THE CITY": 15665406.0,
+        "THE MIA": 3846536.0,
         "RPB EDU & PUBLIC": 0.0
+      },
+      "conv_brand": {
+        "THE CITY": 645,
+        "THE MIA": 51,
+        "RPB EDU & PUBLIC": 0
       },
       "campaigns": [
         {
@@ -967,88 +1352,66 @@
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 5078362,
-          "clicks": 314,
-          "conversions": 5.7,
-          "cpa": 890941,
-          "ctr": 1.43
-        },
-        {
-          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 4105789,
-          "clicks": 76,
-          "conversions": 6.2,
-          "cpa": 662224,
-          "ctr": 19.33
+          "spend": 3597398,
+          "clicks": 294,
+          "conversions": 2.21,
+          "cpa": 1627782,
+          "ctr": 1.25
         },
         {
           "name": "The CiTy_Remarketing_90D_9/2026",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Hiển thị",
-          "spend": 4008749,
-          "clicks": 9997,
-          "conversions": 330.7,
-          "cpa": 12122,
-          "ctr": 15.34
+          "spend": 2628994,
+          "clicks": 8397,
+          "conversions": 242.36,
+          "cpa": 10847,
+          "ctr": 15.38
+        },
+        {
+          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 2310157,
+          "clicks": 33,
+          "conversions": 3.0,
+          "cpa": 770052,
+          "ctr": 21.29
         },
         {
           "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 3319799,
-          "clicks": 91,
-          "conversions": 5.3,
-          "cpa": 626377,
-          "ctr": 8.21
+          "spend": 1891585,
+          "clicks": 61,
+          "conversions": 0.5,
+          "cpa": 3783170,
+          "ctr": 6.87
         },
         {
           "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Performance Max",
-          "spend": 2195302,
-          "clicks": 11738,
-          "conversions": 327.6,
-          "cpa": 6701,
-          "ctr": 12.59
+          "spend": 1615073,
+          "clicks": 9707,
+          "conversions": 252.62,
+          "cpa": 6393,
+          "ctr": 13.49
         },
         {
-          "name": "The City-Search-Brand City-Miền Nam-10122025",
+          "name": "TheCity-hiển thị miền nam-26/08/26",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 1072517,
-          "clicks": 193,
-          "conversions": 6.5,
-          "cpa": 165003,
-          "ctr": 7.5
-        },
-        {
-          "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 1029852,
-          "clicks": 476,
-          "conversions": 36.1,
-          "cpa": 28528,
-          "ctr": 11.3
-        },
-        {
-          "name": "The City - Search-Brand City-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 371733,
-          "clicks": 88,
-          "conversions": 1.8,
-          "cpa": 206518,
-          "ctr": 9.48
+          "type": "Performance Max",
+          "spend": 1598735,
+          "clicks": 9633,
+          "conversions": 113.99,
+          "cpa": 14025,
+          "ctr": 10.47
         },
         {
           "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
@@ -1062,6 +1425,28 @@
           "ctr": 3.92
         },
         {
+          "name": "Search - Brand Mia - Miền Nam-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 1097540,
+          "clicks": 112,
+          "conversions": 3.0,
+          "cpa": 365847,
+          "ctr": 10.75
+        },
+        {
+          "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 986708,
+          "clicks": 574,
+          "conversions": 26.79,
+          "cpa": 36831,
+          "ctr": 11.38
+        },
+        {
           "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
           "brand": "The Mia",
           "account": "The Mia (958-066-7486)",
@@ -1071,6 +1456,17 @@
           "conversions": 16.0,
           "cpa": 52087,
           "ctr": 4.23
+        },
+        {
+          "name": "The City-Search-Brand City-Miền Nam-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 793382,
+          "clicks": 193,
+          "conversions": 3.0,
+          "cpa": 264461,
+          "ctr": 6.21
         },
         {
           "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
@@ -1084,6 +1480,17 @@
           "ctr": 4.55
         },
         {
+          "name": "The City - Search-Brand City-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 243374,
+          "clicks": 116,
+          "conversions": 1.0,
+          "cpa": 243374,
+          "ctr": 7.96
+        },
+        {
           "name": "Search - Brand Mia - Miền Bắc-10122025",
           "brand": "The Mia",
           "account": "The Mia (958-066-7486)",
@@ -1093,46 +1500,35 @@
           "conversions": 0.0,
           "cpa": 0,
           "ctr": 39.62
-        },
-        {
-          "name": "Search - Brand Mia - Miền Nam-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 1097540,
-          "clicks": 112,
-          "conversions": 3.0,
-          "cpa": 365847,
-          "ctr": 10.75
         }
       ]
     }
   },
   "w2": {
-    "revenue": 102812715.0,
-    "kpi_target": 866666666.6666666,
-    "progress": 11.863005576923078,
-    "ads_spend": 35659449.0,
-    "fb_spend": 12634169.0,
-    "gg_spend": 23025280.0,
-    "cir": 34.6838900227467,
-    "roas": 2.883182939814914,
-    "leads": 1003,
-    "fb_leads": 308,
-    "gg_leads": 695,
+    "revenue": 119268710.0,
+    "kpi_target": 758333333.3333334,
+    "progress": 15.727741978021978,
+    "ads_spend": 30201651.0,
+    "fb_spend": 10677849.0,
+    "gg_spend": 19523802.0,
+    "cir": 25.322359066346905,
+    "roas": 3.9490791414019055,
+    "leads": 763,
+    "fb_leads": 210,
+    "gg_leads": 553,
     "sales_detail": {
-      "total_rev": 102812715.0,
+      "total_rev": 119268710.0,
       "so_count": 19,
       "rows_count": 37,
       "brands": {
         "THE CITY": 58931600.0,
-        "THE MIA": 26490300.0,
+        "THE MIA": 42700648.0,
         "RPB EDU & PUBLIC": 13850055.0,
-        "Phí vận chuyển / Khác": 3540760.0
+        "Phí vận chuyển / Khác": 3786407.0
       },
       "regions": {
-        "HCM": 90848915.0,
-        "HN": 11963800.0
+        "HCM": 94776915.0,
+        "HN": 24491795.0
       },
       "reps": {
         "HCMKDKHOA.02": {
@@ -1167,33 +1563,121 @@
         }
       },
       "rep_brand": {
+        "HNIKDYEN.01": {
+          "RPB EDU & PUBLIC": 5344000.0
+        },
         "HCMKDKHOA.02": {
+          "THE MIA": 19870500.0,
           "Phí vận chuyển / Khác": 3540760.0,
           "THE CITY": 58931600.0,
-          "THE MIA": 19870500.0,
           "RPB EDU & PUBLIC": 8506055.0
         },
         "HNIKDMINH.02": {
           "THE MIA": 6619800.0
-        },
-        "HNIKDYEN.01": {
-          "RPB EDU & PUBLIC": 5344000.0
         }
-      }
+      },
+      "new_rev": 102812715.0,
+      "new_brands": {
+        "THE CITY": 58931600.0,
+        "THE MIA": 26490300.0,
+        "RPB EDU & PUBLIC": 13850055.0,
+        "Phí vận chuyển / Khác": 3540760.0
+      },
+      "new_regions": {
+        "HCM": 90848915.0,
+        "HN": 11963800.0
+      },
+      "old_rev": 16455995.0,
+      "old_brands": {
+        "THE CITY": 0.0,
+        "THE MIA": 16210348.0,
+        "RPB EDU & PUBLIC": 0.0,
+        "Phí vận chuyển / Khác": 245647.0
+      },
+      "old_regions": {
+        "HCM": 3928000.0,
+        "HN": 12527995.0
+      },
+      "old_rows": [
+        {
+          "kh_id": "DANCTYHCMQ03.0094",
+          "customer": "CÔNG TY TNHH THƯƠNG MẠI XÂY DỰNG IDO",
+          "phone": "0911632086",
+          "date": "13/11/2026",
+          "qty": 1.0,
+          "price": 1386000,
+          "amount": 1386000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "MKT Tháng 7",
+          "week": "w2",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYHCMQ03.0094",
+          "customer": "CÔNG TY TNHH THƯƠNG MẠI XÂY DỰNG IDO",
+          "phone": "0911632086",
+          "date": "13/11/2026",
+          "qty": 2.0,
+          "price": 1271000,
+          "amount": 2542000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w2",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYHNIBDH.0001",
+          "customer": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VIỆT",
+          "phone": "098 963 3684",
+          "date": "09/11/2026",
+          "qty": 12.0,
+          "price": 1023529,
+          "amount": 12282348,
+          "emp_id": "HNIKDKHOA.01",
+          "emp_name": "Vũ Bách Khoa",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w2",
+          "region": "HN"
+        },
+        {
+          "kh_id": "DANCTYHNIBDH.0001",
+          "customer": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VIỆT",
+          "phone": "098 963 3684",
+          "date": "09/11/2026",
+          "qty": 0.0,
+          "price": 245647,
+          "amount": 245647,
+          "emp_id": "HNIKDKHOA.01",
+          "emp_name": "Vũ Bách Khoa",
+          "brand": "Phí vận chuyển / Khác",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w2",
+          "region": "HN"
+        }
+      ]
     },
     "fb_detail": {
-      "spend": 12634169.0,
-      "conv": 308,
+      "spend": 10677849.0,
+      "conv": 210,
       "brands": {
-        "THE CITY": 2355535.0,
-        "THE MIA": 3840733.0,
-        "RPB EDU & PUBLIC": 6437901.0,
+        "THE CITY": 3372867.0,
+        "THE MIA": 3245942.0,
+        "RPB EDU & PUBLIC": 4059040.0,
         "Khác": 0.0
       },
       "conv_brand": {
-        "THE CITY": 37,
-        "THE MIA": 39,
-        "RPB EDU & PUBLIC": 232,
+        "THE CITY": 88,
+        "THE MIA": 33,
+        "RPB EDU & PUBLIC": 89,
         "Khác": 0
       },
       "campaigns": [
@@ -1204,10 +1688,10 @@
           "clicks": 196,
           "impressions": 8868,
           "ctr": 2.210194,
-          "msgs": 23,
+          "msgs": 13,
           "leads": 2,
-          "total_conv": 25,
-          "cpa": 62558
+          "total_conv": 15,
+          "cpa": 104263
         },
         {
           "name": "RPB EDU- Phonebooth - Lead - Video - 9.9.26",
@@ -1216,10 +1700,10 @@
           "clicks": 232,
           "impressions": 9691,
           "ctr": 2.393974,
-          "msgs": 36,
+          "msgs": 32,
           "leads": 2,
-          "total_conv": 38,
-          "cpa": 27615
+          "total_conv": 34,
+          "cpa": 30864
         },
         {
           "name": "RPB EDU - Phonebooth - Lead - 23.10",
@@ -1228,10 +1712,10 @@
           "clicks": 178,
           "impressions": 8153,
           "ctr": 2.183245,
-          "msgs": 10,
+          "msgs": 8,
           "leads": 1,
-          "total_conv": 11,
-          "cpa": 92320
+          "total_conv": 9,
+          "cpa": 112836
         },
         {
           "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
@@ -1240,10 +1724,10 @@
           "clicks": 169,
           "impressions": 3368,
           "ctr": 5.017815,
-          "msgs": 14,
+          "msgs": 11,
           "leads": 1,
-          "total_conv": 15,
-          "cpa": 61571
+          "total_conv": 12,
+          "cpa": 76964
         },
         {
           "name": "TheCity - Combo ghế - Lead - 21.10.26",
@@ -1252,10 +1736,10 @@
           "clicks": 130,
           "impressions": 4689,
           "ctr": 2.772446,
-          "msgs": 10,
+          "msgs": 8,
           "leads": 0,
-          "total_conv": 10,
-          "cpa": 73071
+          "total_conv": 8,
+          "cpa": 91338
         },
         {
           "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
@@ -1276,10 +1760,10 @@
           "clicks": 121,
           "impressions": 5806,
           "ctr": 2.084051,
-          "msgs": 6,
+          "msgs": 5,
           "leads": 1,
-          "total_conv": 7,
-          "cpa": 98084
+          "total_conv": 6,
+          "cpa": 114432
         },
         {
           "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
@@ -1288,10 +1772,10 @@
           "clicks": 214,
           "impressions": 3843,
           "ctr": 5.568566,
-          "msgs": 25,
+          "msgs": 21,
           "leads": 0,
-          "total_conv": 25,
-          "cpa": 22527
+          "total_conv": 21,
+          "cpa": 26818
         },
         {
           "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
@@ -1300,10 +1784,10 @@
           "clicks": 143,
           "impressions": 3912,
           "ctr": 3.655419,
-          "msgs": 25,
+          "msgs": 21,
           "leads": 1,
-          "total_conv": 26,
-          "cpa": 18604
+          "total_conv": 22,
+          "cpa": 21986
         },
         {
           "name": "RPB EDU -  Page City Athome - Ghế Rooky - Lead - 15.9.26",
@@ -1312,10 +1796,10 @@
           "clicks": 101,
           "impressions": 2952,
           "ctr": 3.421409,
-          "msgs": 23,
+          "msgs": 21,
           "leads": 0,
-          "total_conv": 23,
-          "cpa": 18614
+          "total_conv": 21,
+          "cpa": 20387
         },
         {
           "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
@@ -1336,10 +1820,10 @@
           "clicks": 148,
           "impressions": 2589,
           "ctr": 5.716493,
-          "msgs": 16,
+          "msgs": 15,
           "leads": 0,
-          "total_conv": 16,
-          "cpa": 22583
+          "total_conv": 15,
+          "cpa": 24088
         },
         {
           "name": "TheCity - PhoneBooth - Lead - 27.08.26",
@@ -1360,10 +1844,10 @@
           "clicks": 38,
           "impressions": 2010,
           "ctr": 1.890547,
-          "msgs": 8,
+          "msgs": 6,
           "leads": 1,
-          "total_conv": 9,
-          "cpa": 39899
+          "total_conv": 7,
+          "cpa": 51299
         },
         {
           "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
@@ -1372,10 +1856,10 @@
           "clicks": 139,
           "impressions": 3133,
           "ctr": 4.436642,
-          "msgs": 11,
+          "msgs": 8,
           "leads": 2,
-          "total_conv": 13,
-          "cpa": 27534
+          "total_conv": 10,
+          "cpa": 35794
         },
         {
           "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
@@ -1384,10 +1868,10 @@
           "clicks": 69,
           "impressions": 3224,
           "ctr": 2.140199,
-          "msgs": 7,
+          "msgs": 6,
           "leads": 1,
-          "total_conv": 8,
-          "cpa": 43872
+          "total_conv": 7,
+          "cpa": 50139
         },
         {
           "name": "RPB EDU - Phone.Cora.Vinuni - Lead - 15.10.26",
@@ -1408,10 +1892,10 @@
           "clicks": 15,
           "impressions": 454,
           "ctr": 3.303965,
-          "msgs": 2,
+          "msgs": 1,
           "leads": 0,
-          "total_conv": 2,
-          "cpa": 37518
+          "total_conv": 1,
+          "cpa": 75036
         },
         {
           "name": "TheCity - Airblade - Lead - 27.08.26",
@@ -1420,10 +1904,10 @@
           "clicks": 7,
           "impressions": 291,
           "ctr": 2.405498,
-          "msgs": 2,
+          "msgs": 1,
           "leads": 1,
-          "total_conv": 3,
-          "cpa": 13424
+          "total_conv": 2,
+          "cpa": 20136
         },
         {
           "name": "TheCity - WESLEY - Lead - 11.9.26",
@@ -1476,124 +1960,19 @@
       ]
     },
     "gg_detail": {
-      "spend": 23025280.0,
-      "conv": 695,
+      "spend": 19523802.0,
+      "conv": 553,
       "brands": {
-        "THE CITY": 18534340.0,
-        "THE MIA": 4490940.0,
+        "THE CITY": 13854198.0,
+        "THE MIA": 5669604.0,
         "RPB EDU & PUBLIC": 0.0
       },
+      "conv_brand": {
+        "THE CITY": 543,
+        "THE MIA": 10,
+        "RPB EDU & PUBLIC": 0
+      },
       "campaigns": [
-        {
-          "name": "The City-Ghế VP-Search-Miền Nam-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 4443567,
-          "clicks": 275,
-          "conversions": 5.0,
-          "cpa": 888713,
-          "ctr": 1.43
-        },
-        {
-          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 3592565,
-          "clicks": 66,
-          "conversions": 5.5,
-          "cpa": 653194,
-          "ctr": 19.33
-        },
-        {
-          "name": "The CiTy_Remarketing_90D_9/2026",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Hiển thị",
-          "spend": 3507656,
-          "clicks": 8748,
-          "conversions": 289.4,
-          "cpa": 12120,
-          "ctr": 15.34
-        },
-        {
-          "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 2904824,
-          "clicks": 80,
-          "conversions": 4.7,
-          "cpa": 618048,
-          "ctr": 8.21
-        },
-        {
-          "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Performance Max",
-          "spend": 1920889,
-          "clicks": 10271,
-          "conversions": 286.6,
-          "cpa": 6702,
-          "ctr": 12.59
-        },
-        {
-          "name": "The City-Search-Brand City-Miền Nam-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 938452,
-          "clicks": 169,
-          "conversions": 5.7,
-          "cpa": 164641,
-          "ctr": 7.5
-        },
-        {
-          "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 901121,
-          "clicks": 416,
-          "conversions": 31.6,
-          "cpa": 28516,
-          "ctr": 11.3
-        },
-        {
-          "name": "The City - Search-Brand City-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 325267,
-          "clicks": 77,
-          "conversions": 1.6,
-          "cpa": 203292,
-          "ctr": 9.48
-        },
-        {
-          "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 13300,
-          "clicks": 3,
-          "conversions": 0.0,
-          "cpa": 0,
-          "ctr": 3.26
-        },
-        {
-          "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 39654,
-          "clicks": 2,
-          "conversions": 0.0,
-          "cpa": 0,
-          "ctr": 1.8
-        },
         {
           "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
           "brand": "The Mia",
@@ -1604,6 +1983,105 @@
           "conversions": 5.5,
           "cpa": 776328,
           "ctr": 6.59
+        },
+        {
+          "name": "The City-Ghế VP-Search-Miền Nam-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 3078559,
+          "clicks": 264,
+          "conversions": 5.0,
+          "cpa": 615712,
+          "ctr": 1.18
+        },
+        {
+          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 2321672,
+          "clicks": 69,
+          "conversions": 1.0,
+          "cpa": 2321672,
+          "ctr": 27.82
+        },
+        {
+          "name": "The CiTy_Remarketing_90D_9/2026",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Hiển thị",
+          "spend": 2261813,
+          "clicks": 5909,
+          "conversions": 173.0,
+          "cpa": 13074,
+          "ctr": 15.07
+        },
+        {
+          "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 1841286,
+          "clicks": 65,
+          "conversions": 1.0,
+          "cpa": 1841286,
+          "ctr": 9.8
+        },
+        {
+          "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Performance Max",
+          "spend": 1426243,
+          "clicks": 8287,
+          "conversions": 200.82,
+          "cpa": 7102,
+          "ctr": 11.87
+        },
+        {
+          "name": "TheCity-hiển thị miền nam-26/08/26",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Performance Max",
+          "spend": 1396762,
+          "clicks": 6491,
+          "conversions": 133.98,
+          "cpa": 10425,
+          "ctr": 10.62
+        },
+        {
+          "name": "Search - Brand Mia - Miền Nam-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 1116192,
+          "clicks": 96,
+          "conversions": 4.5,
+          "cpa": 248043,
+          "ctr": 12.37
+        },
+        {
+          "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 789781,
+          "clicks": 397,
+          "conversions": 19.0,
+          "cpa": 41567,
+          "ctr": 11.88
+        },
+        {
+          "name": "The City-Search-Brand City-Miền Nam-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 620874,
+          "clicks": 165,
+          "conversions": 7.0,
+          "cpa": 88696,
+          "ctr": 8.23
         },
         {
           "name": "Search - Brand Mia - Miền Bắc-10122025",
@@ -1617,44 +2095,66 @@
           "ctr": 22.05
         },
         {
-          "name": "Search - Brand Mia - Miền Nam-10122025",
+          "name": "The City - Search-Brand City-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 117208,
+          "clicks": 38,
+          "conversions": 2.0,
+          "cpa": 58604,
+          "ctr": 8.68
+        },
+        {
+          "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
           "brand": "The Mia",
           "account": "The Mia (958-066-7486)",
           "type": "Tìm kiếm",
-          "spend": 1116192,
-          "clicks": 96,
-          "conversions": 4.5,
-          "cpa": 248043,
-          "ctr": 12.37
+          "spend": 39654,
+          "clicks": 2,
+          "conversions": 0.0,
+          "cpa": 0,
+          "ctr": 1.8
+        },
+        {
+          "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 13300,
+          "clicks": 3,
+          "conversions": 0.0,
+          "cpa": 0,
+          "ctr": 3.26
         }
       ]
     }
   },
   "w3": {
-    "revenue": 265270871.0,
-    "kpi_target": 758333333.3333333,
-    "progress": 34.9807741978022,
-    "ads_spend": 26688251.0,
+    "revenue": 313732871.0,
+    "kpi_target": 758333333.3333334,
+    "progress": 41.3713676043956,
+    "ads_spend": 29889683.0,
     "fb_spend": 10250809.0,
-    "gg_spend": 16437442.0,
-    "cir": 10.060754465574172,
-    "roas": 9.939612415965362,
-    "leads": 672,
-    "fb_leads": 274,
-    "gg_leads": 398,
+    "gg_spend": 19638874.0,
+    "cir": 9.527112318428374,
+    "roas": 10.496359931284651,
+    "leads": 801,
+    "fb_leads": 226,
+    "gg_leads": 575,
     "sales_detail": {
-      "total_rev": 265270871.0,
+      "total_rev": 313732871.0,
       "so_count": 15,
       "rows_count": 29,
       "brands": {
-        "THE CITY": 160806650.0,
-        "THE MIA": 99355208.0,
+        "THE CITY": 202004650.0,
+        "THE MIA": 106619208.0,
         "RPB EDU & PUBLIC": 1709900.0,
         "Phí vận chuyển / Khác": 3399113.0
       },
       "regions": {
-        "HCM": 219249351.0,
-        "HN": 46021520.0
+        "HCM": 265991351.0,
+        "HN": 47741520.0
       },
       "reps": {
         "HCMKDKHOA.02": {
@@ -1689,39 +2189,191 @@
         }
       },
       "rep_brand": {
-        "HNIKDYEN.01": {
-          "RPB EDU & PUBLIC": 1709900.0
-        },
         "HCMKDKHOA.02": {
-          "THE MIA": 96597800.0,
+          "THE CITY": 116495030.0,
           "Phí vận chuyển / Khác": 3399113.0,
-          "THE CITY": 116495030.0
-        },
-        "HCMKDNGHIA.02": {
-          "THE MIA": 2757408.0
+          "THE MIA": 96597800.0
         },
         "HNIKDDAO.01": {
           "THE CITY": 38262000.0
         },
+        "HNIKDYEN.01": {
+          "RPB EDU & PUBLIC": 1709900.0
+        },
         "HNIKDMINH.02": {
           "THE CITY": 6049620.0
+        },
+        "HCMKDNGHIA.02": {
+          "THE MIA": 2757408.0
         }
-      }
+      },
+      "new_rev": 265270871.0,
+      "new_brands": {
+        "THE CITY": 160806650.0,
+        "THE MIA": 99355208.0,
+        "RPB EDU & PUBLIC": 1709900.0,
+        "Phí vận chuyển / Khác": 3399113.0
+      },
+      "new_regions": {
+        "HCM": 219249351.0,
+        "HN": 46021520.0
+      },
+      "old_rev": 48462000.0,
+      "old_brands": {
+        "THE CITY": 41198000.0,
+        "THE MIA": 7264000.0,
+        "RPB EDU & PUBLIC": 0.0,
+        "Phí vận chuyển / Khác": 0.0
+      },
+      "old_regions": {
+        "HCM": 46742000.0,
+        "HN": 1720000.0
+      },
+      "old_rows": [
+        {
+          "kh_id": "OMGCTYHCMTBH.0094",
+          "customer": "CÔNG TY TNHH INTER OFFICE",
+          "phone": "0979264517",
+          "date": "20/11/2026",
+          "qty": 6.0,
+          "price": 1550000,
+          "amount": 9300000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "MKT Tháng 6",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "OMGCTYHCMTBH.0094",
+          "customer": "CÔNG TY TNHH INTER OFFICE",
+          "phone": "0902972301",
+          "date": "20/11/2026",
+          "qty": 12.0,
+          "price": 1968000,
+          "amount": 23616000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYHCMQ03.0094",
+          "customer": "CÔNG TY TNHH THƯƠNG MẠI XÂY DỰNG IDO",
+          "phone": "0828672153",
+          "date": "16/11/2026",
+          "qty": 4.0,
+          "price": 1386000,
+          "amount": 5544000,
+          "emp_id": "HCMKDTOAN.02",
+          "emp_name": "Nguyễn Ngọc Toàn",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYHNIBDH.0001",
+          "customer": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VIỆT",
+          "phone": "0949897779",
+          "date": "18/11/2026",
+          "qty": 1.0,
+          "price": 1720000,
+          "amount": 1720000,
+          "emp_id": "HNIKDKHOA.01",
+          "emp_name": "Vũ Bách Khoa",
+          "brand": "THE MIA",
+          "type": "DS KH CŨ",
+          "source": "MKT Tháng 8",
+          "week": "w3",
+          "region": "HN"
+        },
+        {
+          "kh_id": "DANCTYBDGTAN.0257",
+          "customer": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG VÀ MÁY MÓC THIẾT BỊ",
+          "phone": "0919798492",
+          "date": "17/11/2026",
+          "qty": 1.0,
+          "price": 2750000,
+          "amount": 2750000,
+          "emp_id": "HCMKDTHY.02",
+          "emp_name": "Nguyễn Thị Thanh Thy",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYBDGTAN.0257",
+          "customer": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG VÀ MÁY MÓC THIẾT BỊ",
+          "phone": "0919798492",
+          "date": "17/11/2026",
+          "qty": 1.0,
+          "price": 1892000,
+          "amount": 1892000,
+          "emp_id": "HCMKDTHY.02",
+          "emp_name": "Nguyễn Thị Thanh Thy",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYBDGTAN.0257",
+          "customer": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG VÀ MÁY MÓC THIẾT BỊ",
+          "phone": "0919798492",
+          "date": "17/11/2026",
+          "qty": 1.0,
+          "price": 1750000,
+          "amount": 1750000,
+          "emp_id": "HCMKDTHY.02",
+          "emp_name": "Nguyễn Thị Thanh Thy",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        },
+        {
+          "kh_id": "DANCTYBDGTAN.0257",
+          "customer": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG VÀ MÁY MÓC THIẾT BỊ",
+          "phone": "0919798492",
+          "date": "17/11/2026",
+          "qty": 1.0,
+          "price": 1890000,
+          "amount": 1890000,
+          "emp_id": "HCMKDTHY.02",
+          "emp_name": "Nguyễn Thị Thanh Thy",
+          "brand": "THE CITY",
+          "type": "DS KH CŨ",
+          "source": "",
+          "week": "w3",
+          "region": "HCM"
+        }
+      ]
     },
     "fb_detail": {
       "spend": 10250809.0,
-      "conv": 274,
+      "conv": 226,
       "brands": {
-        "THE CITY": 1789880.0,
-        "THE MIA": 3110250.0,
-        "RPB EDU & PUBLIC": 5253410.0,
-        "Khác": 97269.0
+        "THE CITY": 2932107.0,
+        "THE MIA": 2759002.0,
+        "RPB EDU & PUBLIC": 4101105.0,
+        "Khác": 458595.0
       },
       "conv_brand": {
-        "THE CITY": 45,
-        "THE MIA": 59,
-        "RPB EDU & PUBLIC": 168,
-        "Khác": 2
+        "THE CITY": 70,
+        "THE MIA": 47,
+        "RPB EDU & PUBLIC": 100,
+        "Khác": 9
       },
       "campaigns": [
         {
@@ -1731,10 +2383,10 @@
           "clicks": 303,
           "impressions": 11315,
           "ctr": 2.677861,
-          "msgs": 29,
+          "msgs": 27,
           "leads": 0,
-          "total_conv": 29,
-          "cpa": 42589
+          "total_conv": 27,
+          "cpa": 45743
         },
         {
           "name": "The Mia 2026-Lead-BV-Giải pháp tổng thể-Toàn quốc - 9.9.26",
@@ -1743,10 +2395,10 @@
           "clicks": 259,
           "impressions": 9631,
           "ctr": 2.689233,
-          "msgs": 30,
+          "msgs": 27,
           "leads": 0,
-          "total_conv": 30,
-          "cpa": 35297
+          "total_conv": 27,
+          "cpa": 39219
         },
         {
           "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
@@ -1755,10 +2407,10 @@
           "clicks": 196,
           "impressions": 3608,
           "ctr": 5.432373,
-          "msgs": 15,
+          "msgs": 10,
           "leads": 2,
-          "total_conv": 17,
-          "cpa": 61657
+          "total_conv": 12,
+          "cpa": 87348
         },
         {
           "name": "RPB EDU - Phonebooth - Lead - 23.10",
@@ -1767,10 +2419,10 @@
           "clicks": 312,
           "impressions": 8083,
           "ctr": 3.859953,
-          "msgs": 18,
+          "msgs": 16,
           "leads": 0,
-          "total_conv": 18,
-          "cpa": 56173
+          "total_conv": 16,
+          "cpa": 63194
         },
         {
           "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
@@ -1779,10 +2431,10 @@
           "clicks": 141,
           "impressions": 5485,
           "ctr": 2.570647,
-          "msgs": 10,
+          "msgs": 8,
           "leads": 0,
-          "total_conv": 10,
-          "cpa": 68824
+          "total_conv": 8,
+          "cpa": 86030
         },
         {
           "name": "TheCity - Combo ghế - Lead - 21.10.26",
@@ -1791,10 +2443,10 @@
           "clicks": 137,
           "impressions": 5158,
           "ctr": 2.656068,
-          "msgs": 18,
+          "msgs": 17,
           "leads": 1,
-          "total_conv": 19,
-          "cpa": 35415
+          "total_conv": 18,
+          "cpa": 37383
         },
         {
           "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
@@ -1803,10 +2455,10 @@
           "clicks": 57,
           "impressions": 1750,
           "ctr": 3.257143,
-          "msgs": 9,
+          "msgs": 8,
           "leads": 0,
-          "total_conv": 9,
-          "cpa": 72435
+          "total_conv": 8,
+          "cpa": 81490
         },
         {
           "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
@@ -1815,10 +2467,10 @@
           "clicks": 154,
           "impressions": 3993,
           "ctr": 3.856749,
-          "msgs": 23,
+          "msgs": 15,
           "leads": 6,
-          "total_conv": 29,
-          "cpa": 19201
+          "total_conv": 21,
+          "cpa": 26516
         },
         {
           "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
@@ -1827,10 +2479,10 @@
           "clicks": 168,
           "impressions": 5203,
           "ctr": 3.228906,
-          "msgs": 25,
+          "msgs": 24,
           "leads": 0,
-          "total_conv": 25,
-          "cpa": 20856
+          "total_conv": 24,
+          "cpa": 21725
         },
         {
           "name": "RPB - BLACK FRIDAY - 17.11.26",
@@ -1851,10 +2503,10 @@
           "clicks": 49,
           "impressions": 2611,
           "ctr": 1.876676,
-          "msgs": 6,
+          "msgs": 5,
           "leads": 0,
-          "total_conv": 6,
-          "cpa": 71946
+          "total_conv": 5,
+          "cpa": 86335
         },
         {
           "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
@@ -1863,10 +2515,10 @@
           "clicks": 139,
           "impressions": 2467,
           "ctr": 5.634374,
-          "msgs": 11,
+          "msgs": 9,
           "leads": 2,
-          "total_conv": 13,
-          "cpa": 26132
+          "total_conv": 11,
+          "cpa": 30883
         },
         {
           "name": "TheCity - PhoneBooth - Lead - 27.08.26",
@@ -1911,10 +2563,10 @@
           "clicks": 161,
           "impressions": 2924,
           "ctr": 5.506156,
-          "msgs": 18,
+          "msgs": 15,
           "leads": 0,
-          "total_conv": 18,
-          "cpa": 17651
+          "total_conv": 15,
+          "cpa": 21181
         },
         {
           "name": "RPB EDU -  Page City Athome - Ghế Rooky - Lead - 15.9.26",
@@ -1935,132 +2587,27 @@
           "clicks": 37,
           "impressions": 661,
           "ctr": 5.597579,
-          "msgs": 4,
+          "msgs": 3,
           "leads": 0,
-          "total_conv": 4,
-          "cpa": 22092
+          "total_conv": 3,
+          "cpa": 29456
         }
       ]
     },
     "gg_detail": {
-      "spend": 16437442.0,
-      "conv": 398,
+      "spend": 19638874.0,
+      "conv": 575,
       "brands": {
-        "THE CITY": 9793288.0,
-        "THE MIA": 6644154.0,
+        "THE CITY": 13338449.0,
+        "THE MIA": 6300425.0,
         "RPB EDU & PUBLIC": 0.0
       },
+      "conv_brand": {
+        "THE CITY": 559,
+        "THE MIA": 16,
+        "RPB EDU & PUBLIC": 0
+      },
       "campaigns": [
-        {
-          "name": "The City-Ghế VP-Search-Miền Nam-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 1904386,
-          "clicks": 118,
-          "conversions": 1.8,
-          "cpa": 1057992,
-          "ctr": 1.43
-        },
-        {
-          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 1539671,
-          "clicks": 28,
-          "conversions": 2.0,
-          "cpa": 769836,
-          "ctr": 19.33
-        },
-        {
-          "name": "The CiTy_Remarketing_90D_9/2026",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Hiển thị",
-          "spend": 1503281,
-          "clicks": 3749,
-          "conversions": 105.6,
-          "cpa": 14236,
-          "ctr": 15.34
-        },
-        {
-          "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 1244924,
-          "clicks": 34,
-          "conversions": 1.7,
-          "cpa": 732308,
-          "ctr": 8.21
-        },
-        {
-          "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Performance Max",
-          "spend": 823238,
-          "clicks": 4402,
-          "conversions": 104.6,
-          "cpa": 7870,
-          "ctr": 12.59
-        },
-        {
-          "name": "The City-Search-Brand City-Miền Nam-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 402194,
-          "clicks": 72,
-          "conversions": 2.1,
-          "cpa": 191521,
-          "ctr": 7.5
-        },
-        {
-          "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 386195,
-          "clicks": 178,
-          "conversions": 11.5,
-          "cpa": 33582,
-          "ctr": 11.3
-        },
-        {
-          "name": "The City - Search-Brand City-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 139400,
-          "clicks": 33,
-          "conversions": 0.6,
-          "cpa": 232333,
-          "ctr": 9.48
-        },
-        {
-          "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 8937,
-          "clicks": 1,
-          "conversions": 2.0,
-          "cpa": 4468,
-          "ctr": 0.6
-        },
-        {
-          "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 13269,
-          "clicks": 2,
-          "conversions": 1.0,
-          "cpa": 13269,
-          "ctr": 1.08
-        },
         {
           "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
           "brand": "The Mia",
@@ -2071,6 +2618,116 @@
           "conversions": 10.0,
           "cpa": 318483,
           "ctr": 5.35
+        },
+        {
+          "name": "The City-Ghế VP-Search-Miền Nam-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 2961371,
+          "clicks": 306,
+          "conversions": 1.0,
+          "cpa": 2961371,
+          "ctr": 1.14
+        },
+        {
+          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 2348567,
+          "clicks": 28,
+          "conversions": 2.0,
+          "cpa": 1174284,
+          "ctr": 9.49
+        },
+        {
+          "name": "The CiTy_Remarketing_90D_9/2026",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Hiển thị",
+          "spend": 2233274,
+          "clicks": 5031,
+          "conversions": 214.99,
+          "cpa": 10388,
+          "ctr": 17.33
+        },
+        {
+          "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 1838353,
+          "clicks": 80,
+          "conversions": 2.0,
+          "cpa": 919176,
+          "ctr": 6.07
+        },
+        {
+          "name": "The Mia - Video YTB - 19.11",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tạo nhu cầu (Demand Gen)",
+          "spend": 1547574,
+          "clicks": 2484,
+          "conversions": 0.0,
+          "cpa": 0,
+          "ctr": 3.76
+        },
+        {
+          "name": "Search - Brand Mia - Miền Nam-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 1436477,
+          "clicks": 121,
+          "conversions": 3.0,
+          "cpa": 478826,
+          "ctr": 10.82
+        },
+        {
+          "name": "TheCity-hiển thị miền nam-26/08/26",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Performance Max",
+          "spend": 1354127,
+          "clicks": 6086,
+          "conversions": 92.99,
+          "cpa": 14562,
+          "ctr": 9.95
+        },
+        {
+          "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Performance Max",
+          "spend": 1306504,
+          "clicks": 8658,
+          "conversions": 224.94,
+          "cpa": 5808,
+          "ctr": 15.19
+        },
+        {
+          "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 854029,
+          "clicks": 454,
+          "conversions": 16.0,
+          "cpa": 53377,
+          "ctr": 9.25
+        },
+        {
+          "name": "The City-Search-Brand City-Miền Nam-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 367800,
+          "clicks": 128,
+          "conversions": 5.0,
+          "cpa": 73560,
+          "ctr": 10.72
         },
         {
           "name": "Search - Brand Mia - Miền Bắc-10122025",
@@ -2084,60 +2741,71 @@
           "ctr": 16.67
         },
         {
-          "name": "Search - Brand Mia - Miền Nam-10122025",
+          "name": "The City - Search-Brand City-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 74424,
+          "clicks": 36,
+          "conversions": 0.0,
+          "cpa": 0,
+          "ctr": 11.36
+        },
+        {
+          "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
           "brand": "The Mia",
           "account": "The Mia (958-066-7486)",
           "type": "Tìm kiếm",
-          "spend": 1436477,
-          "clicks": 121,
-          "conversions": 2.0,
-          "cpa": 718238,
-          "ctr": 10.82
-        },
-        {
-          "name": "The Mia - Video YTB - 19.11",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tạo nhu cầu",
-          "spend": 1549555,
-          "clicks": 2484,
+          "spend": 13269,
+          "clicks": 2,
           "conversions": 0.0,
           "cpa": 0,
-          "ctr": 3.75
+          "ctr": 1.08
+        },
+        {
+          "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 8937,
+          "clicks": 1,
+          "conversions": 2.0,
+          "cpa": 4468,
+          "ctr": 0.6
         }
       ]
     }
   },
   "w4": {
-    "revenue": 9458664.0,
+    "revenue": 22502664.0,
     "kpi_target": 866666666.6666666,
-    "progress": 1.0913843076923078,
-    "ads_spend": 8454533.0,
-    "fb_spend": 4074534.0,
-    "gg_spend": 4379999.0,
-    "cir": 89.38400814322192,
-    "roas": 1.1187683577555378,
-    "leads": 239,
-    "fb_leads": 110,
-    "gg_leads": 129,
+    "progress": 2.5964612307692305,
+    "ads_spend": 38448373.0,
+    "fb_spend": 12224190.0,
+    "gg_spend": 26224183.0,
+    "cir": 170.86142778472805,
+    "roas": 0.5852696029556309,
+    "leads": 995,
+    "fb_leads": 264,
+    "gg_leads": 731,
     "sales_detail": {
-      "total_rev": 9458664.0,
-      "so_count": 1,
-      "rows_count": 2,
+      "total_rev": 22502664.0,
+      "so_count": 6,
+      "rows_count": 9,
       "brands": {
-        "THE CITY": 0.0,
-        "THE MIA": 9273200.0,
-        "RPB EDU & PUBLIC": 0.0,
-        "Phí vận chuyển / Khác": 185464.0
+        "THE CITY": 10271000.0,
+        "THE MIA": 10456200.0,
+        "RPB EDU & PUBLIC": 1090000.0,
+        "Phí vận chuyển / Khác": 685464.0
       },
       "regions": {
-        "HCM": 9458664.0,
-        "HN": 0.0
+        "HCM": 20912664.0,
+        "HN": 1590000.0
       },
       "reps": {
         "HCMKDKHOA.02": {
-          "rev": 9458664.0,
-          "sos": 1,
+          "rev": 20912664.0,
+          "sos": 4,
           "name": "Lê Minh Khoa",
           "reg": "HCM"
         },
@@ -2155,330 +2823,481 @@
         },
         "HNIKDMINH.02": {
           "rev": 0.0,
-          "sos": 0,
+          "sos": 1,
           "name": "Nguyễn Đức Minh",
           "reg": "HN"
         },
         "HNIKDYEN.01": {
-          "rev": 0.0,
-          "sos": 0,
+          "rev": 1590000.0,
+          "sos": 1,
           "name": "Vũ Hoàng Yến",
           "reg": "HN"
         }
       },
       "rep_brand": {
         "HCMKDKHOA.02": {
-          "THE MIA": 9273200.0,
-          "Phí vận chuyển / Khác": 185464.0
+          "THE MIA": 10456200.0,
+          "Phí vận chuyển / Khác": 185464.0,
+          "THE CITY": 10271000.0
+        },
+        "HNIKDYEN.01": {
+          "RPB EDU & PUBLIC": 1090000.0,
+          "Phí vận chuyển / Khác": 500000.0
+        },
+        "HNIKDMINH.02": {
+          "THE MIA": 0.0
         }
-      }
+      },
+      "new_rev": 22502664.0,
+      "new_brands": {
+        "THE CITY": 10271000.0,
+        "THE MIA": 10456200.0,
+        "RPB EDU & PUBLIC": 1090000.0,
+        "Phí vận chuyển / Khác": 685464.0
+      },
+      "new_regions": {
+        "HCM": 20912664.0,
+        "HN": 1590000.0
+      },
+      "old_rev": 0.0,
+      "old_brands": {
+        "THE CITY": 0.0,
+        "THE MIA": 0.0,
+        "RPB EDU & PUBLIC": 0.0,
+        "Phí vận chuyển / Khác": 0.0
+      },
+      "old_regions": {
+        "HCM": 0.0,
+        "HN": 0.0
+      },
+      "old_rows": []
     },
     "fb_detail": {
-      "spend": 4074534.0,
-      "conv": 110,
+      "spend": 12224190.0,
+      "conv": 264,
       "brands": {
-        "THE CITY": 956396.0,
-        "THE MIA": 1247657.0,
-        "RPB EDU & PUBLIC": 1870481.0,
-        "Khác": 0.0
+        "THE CITY": 3803951.0,
+        "THE MIA": 3754379.0,
+        "RPB EDU & PUBLIC": 4249216.0,
+        "Khác": 416644.0
       },
       "conv_brand": {
-        "THE CITY": 21,
-        "THE MIA": 22,
-        "RPB EDU & PUBLIC": 67,
-        "Khác": 0
+        "THE CITY": 98,
+        "THE MIA": 57,
+        "RPB EDU & PUBLIC": 105,
+        "Khác": 4
       },
       "campaigns": [
         {
           "name": "RPB EDU- Phonebooth - Lead - Video - 9.9.26",
           "brand": "RPB EDU & PUBLIC",
-          "spend": 520360.0,
-          "clicks": 128,
-          "impressions": 5352,
-          "ctr": 2.391629,
-          "msgs": 10,
-          "leads": 0,
-          "total_conv": 10,
-          "cpa": 52036
-        },
-        {
-          "name": "RPB EDU - Phonebooth - Lead - 23.10",
-          "brand": "RPB EDU & PUBLIC",
-          "spend": 416548.0,
-          "clicks": 88,
-          "impressions": 4591,
-          "ctr": 1.916794,
-          "msgs": 5,
+          "spend": 1613090.0,
+          "clicks": 398,
+          "impressions": 15834,
+          "ctr": 2.513578,
+          "msgs": 44,
           "leads": 1,
-          "total_conv": 6,
-          "cpa": 69425
-        },
-        {
-          "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
-          "brand": "THE MIA",
-          "spend": 409552.0,
-          "clicks": 73,
-          "impressions": 1782,
-          "ctr": 4.096521,
-          "msgs": 3,
-          "leads": 0,
-          "total_conv": 3,
-          "cpa": 136517
+          "total_conv": 45,
+          "cpa": 35846
         },
         {
           "name": "The Mia 2026-Lead-BV-Giải pháp tổng thể-Toàn quốc - 9.9.26",
           "brand": "THE MIA",
-          "spend": 370735.0,
-          "clicks": 75,
-          "impressions": 2716,
-          "ctr": 2.761414,
-          "msgs": 8,
+          "spend": 1236723.0,
+          "clicks": 265,
+          "impressions": 9519,
+          "ctr": 2.783906,
+          "msgs": 29,
           "leads": 0,
-          "total_conv": 8,
-          "cpa": 46342
+          "total_conv": 29,
+          "cpa": 42646
+        },
+        {
+          "name": "The Mia - Cung Cấp Giải Pháp - Lead - 07.09.26",
+          "brand": "THE MIA",
+          "spend": 1211373.0,
+          "clicks": 227,
+          "impressions": 5469,
+          "ctr": 4.150667,
+          "msgs": 11,
+          "leads": 1,
+          "total_conv": 12,
+          "cpa": 100948
         },
         {
           "name": "TheCity - Combo ghế - Lead - 21.10.26",
           "brand": "THE CITY",
-          "spend": 291442.0,
-          "clicks": 85,
-          "impressions": 2480,
-          "ctr": 3.427419,
-          "msgs": 13,
-          "leads": 0,
-          "total_conv": 13,
-          "cpa": 22419
-        },
-        {
-          "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
-          "brand": "THE MIA",
-          "spend": 278211.0,
-          "clicks": 23,
-          "impressions": 1001,
-          "ctr": 2.297702,
-          "msgs": 2,
-          "leads": 0,
-          "total_conv": 2,
-          "cpa": 139106
-        },
-        {
-          "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
-          "brand": "RPB EDU & PUBLIC",
-          "spend": 251906.0,
-          "clicks": 63,
-          "impressions": 2508,
-          "ctr": 2.511962,
-          "msgs": 6,
-          "leads": 0,
-          "total_conv": 6,
-          "cpa": 41984
+          "spend": 855547.0,
+          "clicks": 223,
+          "impressions": 8198,
+          "ctr": 2.720176,
+          "msgs": 33,
+          "leads": 2,
+          "total_conv": 35,
+          "cpa": 24444
         },
         {
           "name": "TheCity - Giải pháp - 18.11",
           "brand": "THE CITY",
-          "spend": 241130.0,
-          "clicks": 40,
-          "impressions": 2804,
-          "ctr": 1.426534,
-          "msgs": 3,
+          "spend": 791774.0,
+          "clicks": 101,
+          "impressions": 9380,
+          "ctr": 1.076759,
+          "msgs": 6,
           "leads": 0,
-          "total_conv": 3,
-          "cpa": 80377
+          "total_conv": 6,
+          "cpa": 131962
         },
         {
           "name": "RPB EDU - Ghế Titan - Video - Lead - 8.10.26",
           "brand": "RPB EDU & PUBLIC",
-          "spend": 234653.0,
-          "clicks": 49,
-          "impressions": 1695,
-          "ctr": 2.890855,
-          "msgs": 6,
-          "leads": 0,
-          "total_conv": 6,
-          "cpa": 39109
-        },
-        {
-          "name": "RPB - BLACK FRIDAY - 17.11.26",
-          "brand": "Khác",
-          "spend": 218760.0,
-          "clicks": 23,
-          "impressions": 827,
-          "ctr": 2.781137,
-          "msgs": 4,
-          "leads": 0,
-          "total_conv": 4,
-          "cpa": 54690
+          "spend": 679593.0,
+          "clicks": 165,
+          "impressions": 5107,
+          "ctr": 3.23086,
+          "msgs": 17,
+          "leads": 1,
+          "total_conv": 18,
+          "cpa": 37755
         },
         {
           "name": "RPB EDU - The City Athome - Ghế đa năng - 4.11",
           "brand": "THE CITY",
-          "spend": 176255.0,
-          "clicks": 30,
-          "impressions": 1228,
-          "ctr": 2.442997,
-          "msgs": 3,
+          "spend": 656474.0,
+          "clicks": 140,
+          "impressions": 6486,
+          "ctr": 2.158495,
+          "msgs": 14,
           "leads": 0,
-          "total_conv": 3,
-          "cpa": 58752
+          "total_conv": 14,
+          "cpa": 46891
         },
         {
-          "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
+          "name": "RPB EDU - Phonebooth - Lead - 23.10",
           "brand": "RPB EDU & PUBLIC",
-          "spend": 159856.0,
-          "clicks": 57,
-          "impressions": 1381,
-          "ctr": 4.127444,
-          "msgs": 7,
+          "spend": 597633.0,
+          "clicks": 128,
+          "impressions": 6657,
+          "ctr": 1.922788,
+          "msgs": 4,
+          "leads": 1,
+          "total_conv": 5,
+          "cpa": 119527
+        },
+        {
+          "name": "The Mia - Set up văn phòng - Lead - 26.11",
+          "brand": "THE MIA",
+          "spend": 499541.0,
+          "clicks": 215,
+          "impressions": 3600,
+          "ctr": 5.972222,
+          "msgs": 13,
+          "leads": 1,
+          "total_conv": 14,
+          "cpa": 35682
+        },
+        {
+          "name": "RPB EDU - Phonebooth Tiếng anh - Lead - 29.10",
+          "brand": "RPB EDU & PUBLIC",
+          "spend": 498753.0,
+          "clicks": 125,
+          "impressions": 4673,
+          "ctr": 2.674941,
+          "msgs": 10,
           "leads": 0,
-          "total_conv": 7,
-          "cpa": 22837
+          "total_conv": 10,
+          "cpa": 49875
         },
         {
           "name": "RPB EDU - Ghế nâng hạ Moto - Lead -14/08/26",
           "brand": "RPB EDU & PUBLIC",
-          "spend": 153262.0,
-          "clicks": 37,
-          "impressions": 1332,
-          "ctr": 2.777778,
-          "msgs": 4,
+          "spend": 431677.0,
+          "clicks": 98,
+          "impressions": 4338,
+          "ctr": 2.259106,
+          "msgs": 12,
           "leads": 1,
-          "total_conv": 5,
-          "cpa": 30652
+          "total_conv": 13,
+          "cpa": 33206
         },
         {
-          "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
-          "brand": "THE CITY",
-          "spend": 141685.0,
-          "clicks": 10,
-          "impressions": 814,
-          "ctr": 1.228501,
-          "msgs": 1,
+          "name": "RPB EDU - Bàn nâng hạ Smart Zico - Lead - 21/08/26",
+          "brand": "RPB EDU & PUBLIC",
+          "spend": 428470.0,
+          "clicks": 178,
+          "impressions": 3867,
+          "ctr": 4.603051,
+          "msgs": 14,
           "leads": 0,
-          "total_conv": 1,
-          "cpa": 141685
-        },
-        {
-          "name": "TheCity - PhoneBooth - Lead - 27.08.26",
-          "brand": "THE CITY",
-          "spend": 133103.0,
-          "clicks": 32,
-          "impressions": 1476,
-          "ctr": 2.168022,
-          "msgs": 4,
-          "leads": 0,
-          "total_conv": 4,
-          "cpa": 33276
+          "total_conv": 14,
+          "cpa": 30605
         },
         {
           "name": "TheCity - Giải pháp bàn làm việc - Lead - 301.10",
           "brand": "THE CITY",
-          "spend": 129669.0,
-          "clicks": 58,
-          "impressions": 960,
-          "ctr": 6.041667,
-          "msgs": 1,
+          "spend": 420824.0,
+          "clicks": 170,
+          "impressions": 2911,
+          "ctr": 5.839918,
+          "msgs": 4,
           "leads": 0,
-          "total_conv": 1,
-          "cpa": 129669
+          "total_conv": 4,
+          "cpa": 105206
+        },
+        {
+          "name": "TheCity - PhoneBooth - Lead - 27.08.26",
+          "brand": "THE CITY",
+          "spend": 420719.0,
+          "clicks": 114,
+          "impressions": 4652,
+          "ctr": 2.450559,
+          "msgs": 14,
+          "leads": 2,
+          "total_conv": 16,
+          "cpa": 26295
+        },
+        {
+          "name": "RPB - BLACK FRIDAY - 17.11.26",
+          "brand": "Khác",
+          "spend": 416644.0,
+          "clicks": 51,
+          "impressions": 1719,
+          "ctr": 2.966841,
+          "msgs": 4,
+          "leads": 0,
+          "total_conv": 4,
+          "cpa": 104161
+        },
+        {
+          "name": "The Mia - Giải pháp văn phòng - Lead - 24.09.26",
+          "brand": "THE MIA",
+          "spend": 409107.0,
+          "clicks": 29,
+          "impressions": 1484,
+          "ctr": 1.954178,
+          "msgs": 2,
+          "leads": 0,
+          "total_conv": 2,
+          "cpa": 204554
+        },
+        {
+          "name": "The Mia - Branding - Thurplay - 25.11",
+          "brand": "THE MIA",
+          "spend": 257829.0,
+          "clicks": 9,
+          "impressions": 3895,
+          "ctr": 0.231065,
+          "msgs": 0,
+          "leads": 0,
+          "total_conv": 0,
+          "cpa": 0
+        },
+        {
+          "name": "TheCity - Ghế Robotic - 26.11",
+          "brand": "THE CITY",
+          "spend": 252115.0,
+          "clicks": 160,
+          "impressions": 3411,
+          "ctr": 4.690707,
+          "msgs": 17,
+          "leads": 1,
+          "total_conv": 18,
+          "cpa": 14006
+        },
+        {
+          "name": "TheCity - Giải pháp ghế - Lead - 11.9.26",
+          "brand": "THE CITY",
+          "spend": 204988.0,
+          "clicks": 24,
+          "impressions": 1281,
+          "ctr": 1.873536,
+          "msgs": 1,
+          "leads": 1,
+          "total_conv": 2,
+          "cpa": 102494
+        },
+        {
+          "name": "TheCity - Phonebooth - 27.11",
+          "brand": "THE CITY",
+          "spend": 201510.0,
+          "clicks": 18,
+          "impressions": 1486,
+          "ctr": 1.211306,
+          "msgs": 2,
+          "leads": 1,
+          "total_conv": 3,
+          "cpa": 67170
+        },
+        {
+          "name": "The Mia - Set up văn phòng - Tương tác - 26.11",
+          "brand": "THE MIA",
+          "spend": 139806.0,
+          "clicks": 55,
+          "impressions": 18699,
+          "ctr": 0.294133,
+          "msgs": 0,
+          "leads": 0,
+          "total_conv": 0,
+          "cpa": 0
         }
       ]
     },
     "gg_detail": {
-      "spend": 4379999.0,
-      "conv": 129,
+      "spend": 26224183.0,
+      "conv": 731,
       "brands": {
-        "THE CITY": 1234896.0,
-        "THE MIA": 3145103.0,
+        "THE CITY": 15888504.0,
+        "THE MIA": 10335679.0,
         "RPB EDU & PUBLIC": 0.0
       },
+      "conv_brand": {
+        "THE CITY": 702,
+        "THE MIA": 29,
+        "RPB EDU & PUBLIC": 0
+      },
       "campaigns": [
+        {
+          "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 5183087,
+          "clicks": 295,
+          "conversions": 20.0,
+          "cpa": 259154,
+          "ctr": 5.93
+        },
+        {
+          "name": "TheCity-hiển thị miền nam-26/08/26",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Performance Max",
+          "spend": 3251070,
+          "clicks": 15620,
+          "conversions": 231.49,
+          "cpa": 14044,
+          "ctr": 10.31
+        },
+        {
+          "name": "The Mia - Video YTB - 19.11",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tạo nhu cầu (Demand Gen)",
+          "spend": 3248579,
+          "clicks": 3190,
+          "conversions": 0.0,
+          "cpa": 0,
+          "ctr": 5.29
+        },
         {
           "name": "The City-Ghế VP-Search-Miền Nam-10122025",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 739524,
-          "clicks": 46,
-          "conversions": 0.3,
-          "cpa": 2465080,
+          "spend": 2964106,
+          "clicks": 437,
+          "conversions": 5.0,
+          "cpa": 592821,
           "ctr": 1.43
-        },
-        {
-          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 597896,
-          "clicks": 11,
-          "conversions": 0.3,
-          "cpa": 1992987,
-          "ctr": 19.33
         },
         {
           "name": "The CiTy_Remarketing_90D_9/2026",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Hiển thị",
-          "spend": 583765,
-          "clicks": 1456,
-          "conversions": 16.3,
-          "cpa": 35814,
-          "ctr": 15.34
+          "spend": 2384647,
+          "clicks": 5788,
+          "conversions": 216.51,
+          "cpa": 11014,
+          "ctr": 16.77
+        },
+        {
+          "name": "The City -Bàn VP-Search-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 2330419,
+          "clicks": 36,
+          "conversions": 2.0,
+          "cpa": 1165210,
+          "ctr": 8.43
         },
         {
           "name": "The City-Ghế VP-Search-Miền Bắc-10122025",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 483438,
-          "clicks": 13,
-          "conversions": 0.3,
-          "cpa": 1611460,
-          "ctr": 8.21
+          "spend": 2231115,
+          "clicks": 109,
+          "conversions": 2.0,
+          "cpa": 1115558,
+          "ctr": 4.56
+        },
+        {
+          "name": "Search - Brand Mia - Miền Nam-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 1517776,
+          "clicks": 104,
+          "conversions": 5.0,
+          "cpa": 303555,
+          "ctr": 8.04
         },
         {
           "name": "TheCity-hiển thị miền bắc -26/08/26 #2",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Performance Max",
-          "spend": 319686,
-          "clicks": 1709,
-          "conversions": 16.1,
-          "cpa": 19856,
-          "ctr": 12.59
-        },
-        {
-          "name": "The City-Search-Brand City-Miền Nam-10122025",
-          "brand": "The City",
-          "account": "Nguyễn Thành Long (563-582-4813)",
-          "type": "Tìm kiếm",
-          "spend": 156183,
-          "clicks": 28,
-          "conversions": 0.3,
-          "cpa": 520610,
-          "ctr": 7.5
+          "spend": 1395060,
+          "clicks": 8640,
+          "conversions": 223.98,
+          "cpa": 6229,
+          "ctr": 15.33
         },
         {
           "name": "The City -Search-Nội thất phòng giám đốc-phòng họp",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 149970,
-          "clicks": 69,
-          "conversions": 1.8,
-          "cpa": 83317,
-          "ctr": 11.3
+          "spend": 652276,
+          "clicks": 398,
+          "conversions": 17.0,
+          "cpa": 38369,
+          "ctr": 9.9
         },
         {
-          "name": "The City - Search-Brand City-Miền Bắc-10122025",
+          "name": "The City-Search-Brand City-Miền Nam-10122025",
           "brand": "The City",
           "account": "Nguyễn Thành Long (563-582-4813)",
           "type": "Tìm kiếm",
-          "spend": 54133,
-          "clicks": 13,
-          "conversions": 0.1,
-          "cpa": 541330,
-          "ctr": 9.48
+          "spend": 609396,
+          "clicks": 163,
+          "conversions": 4.0,
+          "cpa": 152349,
+          "ctr": 11.33
+        },
+        {
+          "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 183654,
+          "clicks": 5,
+          "conversions": 3.0,
+          "cpa": 61218,
+          "ctr": 2.75
+        },
+        {
+          "name": "Search - Brand Mia - Miền Bắc-10122025",
+          "brand": "The Mia",
+          "account": "The Mia (958-066-7486)",
+          "type": "Tìm kiếm",
+          "spend": 107608,
+          "clicks": 43,
+          "conversions": 0.0,
+          "cpa": 0,
+          "ctr": 21.08
         },
         {
           "name": "The Mia -Bàn VP-Search-Miền Bắc-10122025",
@@ -2487,64 +3306,20 @@
           "type": "Tìm kiếm",
           "spend": 94975,
           "clicks": 3,
-          "conversions": 16.0,
-          "cpa": 5936,
-          "ctr": 1.76
-        },
-        {
-          "name": "The Mia-Ghế VP-Search-Miền Bắc-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 164184,
-          "clicks": 2,
-          "conversions": 14.0,
-          "cpa": 11727,
-          "ctr": 1.42
-        },
-        {
-          "name": "The Mia - Ghế Văn Phòng - Tìm kiếm - 2.11",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 1341110,
-          "clicks": 41,
-          "conversions": 70.0,
-          "cpa": 19159,
-          "ctr": 6.07
-        },
-        {
-          "name": "Search - Brand Mia - Miền Bắc-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 48673,
-          "clicks": 11,
-          "conversions": 7.0,
-          "cpa": 6953,
-          "ctr": 10.78
-        },
-        {
-          "name": "Search - Brand Mia - Miền Nam-10122025",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tìm kiếm",
-          "spend": 398645,
-          "clicks": 22,
           "conversions": 1.0,
-          "cpa": 398645,
-          "ctr": 6.3
+          "cpa": 94975,
+          "ctr": 1.62
         },
         {
-          "name": "The Mia - Video YTB - 19.11",
-          "brand": "The Mia",
-          "account": "The Mia (958-066-7486)",
-          "type": "Tạo nhu cầu",
-          "spend": 587390,
-          "clicks": 618,
+          "name": "The City - Search-Brand City-Miền Bắc-10122025",
+          "brand": "The City",
+          "account": "Nguyễn Thành Long (563-582-4813)",
+          "type": "Tìm kiếm",
+          "spend": 70415,
+          "clicks": 32,
           "conversions": 0.0,
           "cpa": 0,
-          "ctr": 5.15
+          "ctr": 9.88
         }
       ]
     }
